@@ -21,7 +21,6 @@
   'use strict';
 
   var M = window.Motion;
-  var REDUCED_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ===============================================================================================
   // 1. Query-string carry-over: when the page URL has ?params, internal links keep them
@@ -627,14 +626,14 @@
   });
 
   // ===============================================================================================
-  // 7. Ticker: the strip of creatives scrolls left at 60px/s, slows to 15% speed while hovered,
+  // 7. Ticker: the strip of creatives scrolls left at 42px/s, slows to 15% speed while hovered,
   //    loops seamlessly (items that leave on the left are moved to the end of the list, extra copies
   //    are added when the items do not fill the screen), runs only while within 100px of the
-  //    viewport and the tab is visible, and stays still for visitors who prefer reduced motion.
+  //    viewport and the tab is visible.
   // ===============================================================================================
   var TICKERS = {
     // Home page, "Creatives" section
-    'framer-18o8l5o': { velocity: 60, hoverFactor: 0.15, gap: 20 },
+    'framer-18o8l5o': { velocity: 42, hoverFactor: 0.15, gap: 14 },
   };
 
   function initTicker(container, cfg) {
@@ -697,7 +696,7 @@
       clones.forEach(function (c) { place(c.el, state.positions[c.index].end + (state.total + cfg.gap) * (c.group + 1)); });
     }
     function step(data) {
-      if (!state.total || !inView || document.visibilityState !== 'visible' || REDUCED_MOTION) return;
+      if (!state.total || !inView || document.visibilityState !== 'visible') return; // runs with Reduce Motion too (Nik, 23 Dec)
       offset -= (data.delta / 1000) * (cfg.velocity * speed.get());
       render();
     }

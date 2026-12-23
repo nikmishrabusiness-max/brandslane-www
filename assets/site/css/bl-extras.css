@@ -54,44 +54,69 @@ html .framer-6MOzy .framer-8zoytp {   /* Who it's for */
   max-width: 1440px;
 }
 
-/* ---------- Smaller carousel cards (slide + carousel scaled by f; the card itself is
-   zoomed by f so its text, image and padding shrink together and nothing gets cramped) ----------
-   Case studies f = .83 · Paid Ads f = .88 · Performance Creatives f = .75 */
-.framer-14y1lm9-container li > [class$="-container"] > * { zoom: .83; }
-.framer-1qcpkqo-container li > [class$="-container"] > * { zoom: .88; }
-.framer-186z093-container li > [class$="-container"] > * { zoom: .75; }
+/* ---------- Creatives strip after the hero: same card size as hello.brandslane.co (23 Dec 2026) ---------- */
+html .framer-6MOzy .framer-18o8l5o > ul { gap: 14px !important; }  /* same value in site.js TICKERS */
+html .framer-6MOzy .framer-18o8l5o .framer-hXdb4 .framer-xja6yn-container {
+  width: clamp(180px, 15.5vw, 240px); height: auto; aspect-ratio: 9 / 16;
+}
 
+/* ---------- Carousels: continuous drift (slideshow.js `drift`), so no arrows and no room kept for them ---------- */
+.framer-14y1lm9-container .framer--slideshow-controls,
+.framer-1qcpkqo-container .framer--slideshow-controls,
+.framer-186z093-container .framer--slideshow-controls { display: none !important; }
+.framer-14y1lm9-container ul, .framer-1qcpkqo-container ul, .framer-186z093-container ul { will-change: transform; }
+html .framer-6MOzy .framer-xxx3y1 { padding-bottom: 80px; }
+html .framer-6MOzy .framer-16asqb6, html .framer-6MOzy .framer-1fn1c4g { padding-bottom: 0; }
+
+/* ---------- Case studies: cards scaled by .83 (zoom shrinks text, image and padding together) ---------- */
+.framer-14y1lm9-container li > [class$="-container"] > * { zoom: .83; }
+html .framer-6MOzy .framer-14y1lm9-container { height: 515px; }   /* 620 */
 @media (min-width: 1200px) {
   .framer-14y1lm9-container li > [class$="-container"] { width: calc((35.714285714285715% - 15.428571428571429px) * .83) !important; }
-  .framer-1qcpkqo-container li > [class$="-container"] { width: calc((35.714285714285715% - 15.428571428571429px) * .88) !important; }
-  .framer-186z093-container li > [class$="-container"] { width: calc((35.714285714285715% - 15.428571428571429px) * .75) !important; }
 }
+@media (min-width: 1200px) and (max-width: 1439.98px) { html .framer-6MOzy .framer-14y1lm9-container { height: 548px; } } /* 660 */
 @media (min-width: 810px) and (max-width: 1199.98px) {
   .framer-14y1lm9-container li > [class$="-container"] { width: calc((50% - 12px) * .83) !important; }
-  .framer-1qcpkqo-container li > [class$="-container"] { width: calc((50% - 12px) * .88) !important; }
-  .framer-186z093-container li > [class$="-container"] { width: calc((50% - 12px) * .75) !important; }
+  html .framer-6MOzy .framer-14y1lm9-container { height: 498px; } /* 600 */
 }
 @media (max-width: 809.98px) {
   .framer-14y1lm9-container li > [class$="-container"] { width: 83% !important; }
-  .framer-1qcpkqo-container li > [class$="-container"] { width: 88% !important; }
-  .framer-186z093-container li > [class$="-container"] { width: 75% !important; }
-}
-/* carousel heights × f, per breakpoint (base values from index.css) */
-html .framer-6MOzy .framer-14y1lm9-container { height: 515px; }   /* 620 */
-html .framer-6MOzy .framer-1qcpkqo-container { height: 454px; }   /* 516 */
-html .framer-6MOzy .framer-186z093-container { height: 570px; }   /* 760 */
-@media (min-width: 1200px) and (max-width: 1439.98px) {
-  html .framer-6MOzy .framer-14y1lm9-container { height: 548px; } /* 660 */
-  html .framer-6MOzy .framer-1qcpkqo-container { height: 440px; } /* 500 */
-  html .framer-6MOzy .framer-186z093-container { height: 473px; } /* 630 */
-}
-@media (min-width: 810px) and (max-width: 1199.98px) {
-  html .framer-6MOzy .framer-14y1lm9-container { height: 498px; } /* 600 */
-  html .framer-6MOzy .framer-1qcpkqo-container { height: 431px; } /* 490 */
-  html .framer-6MOzy .framer-186z093-container { height: 443px; } /* 590 */
-}
-@media (max-width: 809.98px) {
   html .framer-6MOzy .framer-14y1lm9-container { height: 481px; } /* 580 */
-  html .framer-6MOzy .framer-1qcpkqo-container { height: 431px; } /* 490 */
-  html .framer-6MOzy .framer-186z093-container { height: 435px; } /* 580 */
 }
+
+/* ---------- Outsourced CMO carousels: hello.brandslane.co card sizes (23 Dec 2026) ----------
+   Every picture gets the same frame (Paid Ads 1:1, Performance Creatives 9:16), the row is as tall as its
+   cards need, and all cards in a row end at the same line, tags right under the picture. */
+html .framer-6MOzy .framer-1qcpkqo-container, html .framer-6MOzy .framer-186z093-container { height: auto; }
+:is(.framer-1qcpkqo-container, .framer-186z093-container) section > div { position: relative !important; height: auto !important; }
+:is(.framer-1qcpkqo-container, .framer-186z093-container) section,
+:is(.framer-1qcpkqo-container, .framer-186z093-container) ul { height: auto !important; }
+:is(.framer-1qcpkqo-container, .framer-186z093-container) ul { align-items: stretch !important; gap: 16px !important; }
+:is(.framer-1qcpkqo-container, .framer-186z093-container) li > [class$="-container"] { display: flex; height: auto !important; }
+.framer-1qcpkqo-container li > [class$="-container"] { width: clamp(320px, 26.5vw, 460px) !important; }
+.framer-186z093-container li > [class$="-container"] { width: clamp(220px, 19vw, 290px) !important; }
+:is(.framer-1qcpkqo-container, .framer-186z093-container) .framer-Ee9cO.framer-1i9s69e { height: auto !important; padding: 12px; gap: 14px; justify-content: flex-start; }
+:is(.framer-1qcpkqo-container, .framer-186z093-container) .framer-Ee9cO .framer-lmflm7 { padding: 0; zoom: .85; }
+:is(.framer-1qcpkqo-container, .framer-186z093-container) .framer-Ee9cO .framer-m6mdmg { gap: 8px; }
+/* picture frames */
+.framer-1qcpkqo-container .framer-Ee9cO .framer-1bv3m6p { aspect-ratio: 1 / 1 !important; }
+.framer-1qcpkqo-container .framer-Ee9cO .framer-1bv3m6p img { object-fit: cover !important; object-position: left center !important; }
+.framer-186z093-container .framer-Ee9cO .framer-oqsjc5 { flex: none; height: auto; aspect-ratio: 9 / 16; }
+.framer-186z093-container .framer-Ee9cO .framer-2oxw23-container { height: 100%; }
+.framer-186z093-container .framer-Ee9cO .framer-1bv3m6p { height: 100% !important; aspect-ratio: auto !important; }
+/* static ads are 4:5 or 1:1: shown whole, over a blurred copy of themselves (bl-extras.js) */
+.framer-186z093-container .framer-1bv3m6p img { object-fit: contain !important; object-position: center !important; position: relative; }
+.framer-186z093-container .framer-1bv3m6p img.bl-blur { position: absolute; inset: 0; object-fit: cover !important; filter: blur(22px) brightness(.8); transform: scale(1.15); }
+@media (max-width: 809.98px) {
+  .framer-1qcpkqo-container ul { gap: 14px !important; }
+  .framer-186z093-container ul { gap: 12px !important; }
+  .framer-1qcpkqo-container li > [class$="-container"] { width: min(76vw, 300px) !important; }
+  .framer-186z093-container li > [class$="-container"] { width: min(47vw, 180px) !important; }
+  .framer-1qcpkqo-container .framer-Ee9cO .framer-1bv3m6p { aspect-ratio: 16 / 10 !important; }
+  .framer-1qcpkqo-container .framer-Ee9cO .framer-1bv3m6p img { object-fit: contain !important; object-position: center !important; }
+  .framer-186z093-container .framer-Ee9cO.framer-1i9s69e { padding: 8px; gap: 10px; }
+  .framer-186z093-container .framer-Ee9cO .framer-lmflm7 { zoom: .7; }
+}
+
+/* ---------- Hidden sections ("How are we different", until the founder video exists) ---------- */
+html .framer-6MOzy > [hidden] { display: none; }

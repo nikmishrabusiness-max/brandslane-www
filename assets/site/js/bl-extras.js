@@ -33,6 +33,13 @@
     if (open) { setDd(open, false); open.classList.add('suppress'); var b = open.querySelector('.bl-dd-btn'); if (b) b.focus(); }
   });
 
+  /* ---------- Performance Creatives: static ads sit whole in the 9:16 frame over a blurred copy ---------- */
+  document.querySelectorAll('.framer-186z093-container .framer-1bv3m6p img').forEach(function (img) {
+    var blur = img.cloneNode(false);
+    blur.className = 'bl-blur'; blur.alt = ''; blur.setAttribute('aria-hidden', 'true');
+    img.before(blur);
+  });
+
   /* ---------- Drifting dots behind the hero + the creatives strip ----------
      Same particles as the SOP page (ai-advertising-system.html): 280 dots over its 1440x1188 hero,
      so the count follows the area. The canvas sits in the page root (z-index 0) under the two sections

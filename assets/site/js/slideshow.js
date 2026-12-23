@@ -21,6 +21,11 @@
  * Constants and rules were read from Framer's Slideshow source and from Framer Motion's drag code and
  * checked frame by frame against the live site. Nothing here is Framer code.
  */
+/*
+ * Brandslane change, 23 Dec 2026: instances with a `drift` prop (px per second) no longer step every 2 s.
+ * They move continuously like hello.brandslane.co: mouse over pauses, a tap toggles pause on touch, drag works.
+ * Their arrows are hidden in bl-extras.css. Deliberately NOT gated on prefers-reduced-motion.
+ */
 (function () {
   'use strict';
 
@@ -38,18 +43,21 @@
   var SLIDESHOWS = {
     // Case Studies, "World Class Brands Rely On Us"
     'framer-14y1lm9-container': {
+      drift: { desktop: 30, phone: 25 },
       autoPlay: true, interval: 2, playOffscreen: false, effectsHover: true, drag: true,
       startFrom: 0, gap: 24, transition: SPRING, dots: null,
       itemAmount: { desktop: 2.8, tablet: 2, phone: 1 }, arrowBottom: { desktop: -70, tablet: -70, phone: -60 },
     },
     // CMO section, "Paid Ads Scaling"
     'framer-1qcpkqo-container': {
+      drift: { desktop: 35, phone: 31 },
       autoPlay: true, interval: 2, playOffscreen: false, effectsHover: true, drag: true,
       startFrom: 0, gap: 24, transition: SPRING, dots: null,
       itemAmount: { desktop: 2.8, tablet: 2, phone: 1 }, arrowBottom: -70,
     },
     // CMO section, "Performance Creatives" (YouTube cards)
     'framer-186z093-container': {
+      drift: { desktop: 32, phone: 80 },
       autoPlay: true, interval: 2, playOffscreen: false, effectsHover: true, drag: true,
       startFrom: 0, gap: 24, transition: SPRING, dots: null,
       itemAmount: { desktop: 2.8, tablet: 2, phone: 1 }, arrowBottom: -70,
@@ -150,7 +158,10 @@
     var start = a ? a.offsetLeft : 0;
     this.setSize({
       parent: ul.offsetWidth,
-      children: (b ? b.offsetLeft + b.offsetWidth : 0) - start + gap,
+      // drifting lists: the exact (fractional) distance to the next copy, so the loop has no visible jump
+      children: SLIDESHOWS[this.key].drift
+        ? this.slides[this.count].getBoundingClientRect().left - this.slides[0].getBoundingClientRect().left
+        : (b ? b.offsetLeft + b.offsetWidth : 0) - start + gap,
       item: a ? a.offsetWidth : 0,
       itemWidth: a ? a.offsetWidth : 0,
       itemHeight: a ? a.offsetHeight : 0,
@@ -245,6 +256,7 @@
     this.hovering = false;        // only re-renders here (the original fades arrows in with it; off on this site)
     this.mouseDown = false;
     this.dragging = false;
+    this.hold = false;            // drift only: paused by the mouse being over it, or by a tap
     this.resizing = false;
     this.inView = false;
     this.pageVisible = !document.hidden;
@@ -299,7 +311,7 @@
     var deps = v.sizeVersion + '|' + this.index + '|' + this.resizing;
     if (deps !== this.lastDeps) {
       this.lastDeps = deps;
-      if (v.size && this.sawFirstResize && this.resizing) this.x.set(this.target(this.index, v.size));
+      if (!p.drift && v.size && this.sawFirstResize && this.resizing) this.x.set(this.target(this.index, v.size));
     }
 
     // "Resizing" clears itself 500 ms after it was set.
@@ -332,7 +344,7 @@
   // Spring to the current slide if not there, then (autoplay) count down to the next one.
   Controller.prototype.play = function (s) {
     var p = this.p, self = this;
-    if (!s.size || !s.size.parent || s.dragging) return;
+    if (p.drift || !s.size || !s.size.parent || s.dragging) return;
     var target = this.target(s.index, s.size);
     if (this.x.get() !== target) M.animate(this.x, target, p.transition);
     if (p.autoPlay && s.autoPlayOn && (p.playOffscreen || s.visible)) {
@@ -386,6 +398,21 @@
       self.set('mouseDown', true);
     }, opts);
     v.section.addEventListener('mouseup', function () { self.set('mouseDown', false); }, opts);
+
+    // Drift: pause while the mouse is over the cards; on touch a tap pauses / resumes.
+    if (p.drift) {
+      var touch = false;
+      v.section.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') self.hold = true; }, opts);
+      v.section.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') self.hold = false; }, opts);
+      v.section.addEventListener('pointerdown', function (e) { touch = e.pointerType !== 'mouse'; }, opts);
+      v.section.addEventListener('click', function () { if (touch) self.hold = !self.hold; }, opts);
+      // Letting go after a drag is not a click: without this, dragging across a video starts it.
+      var downX = 0;
+      v.section.addEventListener('pointerdown', function (e) { downX = e.clientX; }, opts);
+      v.section.addEventListener('click', function (e) {
+        if (e.detail && Math.abs(e.clientX - downX) > 5) { e.stopPropagation(); e.preventDefault(); }
+      }, { capture: true, signal: signal });
+    }
 
     // Arrows: one slide back / forward. Pressed arrows scale to 0.9 over 0.15 s.
     v.prev.addEventListener('click', function () { self.shift(-1); }, opts);
@@ -507,7 +534,7 @@
     function onDragEnd(info) {
       ctrl.set('dragging', false);
       var v = ctrl.view;
-      if (!v || !v.size) return;
+      if (!v || !v.size || ctrl.p.drift) return;
       var item = v.size.item;
       var dx = info.offset.x, vx = info.velocity.x;
       var back = dx < -item / 2, fwd = dx > item / 2;
@@ -584,7 +611,9 @@
     entries.forEach(function (e) {
       var v = e.target.__ssView;
       var ctrl = v && controllers[v.key];
-      if (ctrl && ctrl.view === v) ctrl.set('inView', e.isIntersecting);
+      if (!ctrl || ctrl.view !== v) return;
+      if (!e.isIntersecting) ctrl.hold = false; // a tapped pause ends once it is scrolled away
+      ctrl.set('inView', e.isIntersecting);
     });
   }, { threshold: 0 });
 
@@ -692,6 +721,16 @@
     };
     if (mq.addEventListener) mq.addEventListener('change', onChange); else mq.addListener(onChange);
   });
+
+  // Drift: every frame, move the lists that are on screen and not held or dragged (paint() wraps the loop).
+  var phone = window.matchMedia(BREAKPOINTS[3]);
+  M.frame.update(function (frame) {
+    Object.keys(controllers).forEach(function (k) {
+      var c = controllers[k], d = c.p.drift;
+      if (!d || !c.view || !c.view.size || !c.inView || !c.pageVisible || c.hold || c.dragging) return;
+      c.x.set((c.x.get() || 0) - (phone.matches ? d.phone : d.desktop) * frame.delta / 1000);
+    });
+  }, true);
 
   document.addEventListener('visibilitychange', function () {
     Object.keys(controllers).forEach(function (k) { controllers[k].set('pageVisible', !document.hidden); });
