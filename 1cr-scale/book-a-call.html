@@ -75,14 +75,8 @@ p{margin:0}
 /* the head breaks out of the 760px form column so line 2 of the headline fits on one line */
 .book-head{text-align:center;width:min(1240px,calc(100vw - 40px));margin:0 0 26px;position:relative;left:50%;transform:translateX(-50%)}
 .eyebrow{display:inline-block;font:600 13.5px/1.3 var(--body);color:var(--muted)}
-.book-head h1{margin-top:12px;font-size:clamp(30px,3.7vw,50px);line-height:1.14;font-weight:700;letter-spacing:-.032em;text-wrap:initial}
-.book-head h1 .l1{display:block;font-size:clamp(26px,3vw,38px)}
-.book-head h1 .l2{display:block;white-space:nowrap}
-.book-head h1 .hl{color:inherit}
-.book-head .sub{margin:14px auto 0;max-width:640px;font-size:17px;color:var(--muted)}
-.reassure{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px}
-.reassure li{display:inline-flex;align-items:center;gap:7px;font:600 14.5px/1.3 var(--body);color:var(--ink)}
-.reassure svg{color:var(--green);flex:none}
+.book-head h1{font-size:clamp(30px,3.7vw,50px);line-height:1.14;font-weight:700;letter-spacing:-.032em;text-wrap:balance}
+.book-head .sub{margin:14px auto 0;text-wrap:balance;max-width:640px;font-size:17px;color:var(--muted)}
 .disclaimer{width:min(1000px,calc(100vw - 40px));position:relative;left:50%;transform:translateX(-50%);margin:0 0 16px;text-align:center;font:600 14px/1.5 var(--body);color:var(--red);letter-spacing:.01em}
 .disclaimer b{font-weight:500}
 
@@ -131,13 +125,8 @@ p{margin:0}
   .book{padding:22px 16px 44px}
   .book-head{margin-bottom:18px}
   .eyebrow{font-size:12.5px}
-  .book-head h1{margin-top:8px;font-size:30px;line-height:1.15}
-  .book-head h1 .l1{font-size:24px}
-  .book-head h1 .l2{white-space:normal}
+  .book-head h1{font-size:30px;line-height:1.15}
   .book-head .sub{margin-top:10px;font-size:15.5px}
-  .reassure{margin-top:12px;gap:6px 14px}
-  .reassure li{font-size:13px;gap:5px}
-  .reassure svg{width:15px;height:15px}
   .disclaimer{font-size:13px;margin-bottom:12px;width:calc(100vw - 32px)}
   .form-card{padding:20px 18px 22px}
   .bk-head{padding:18px 18px;gap:12px}
@@ -166,13 +155,8 @@ p{margin:0}
 
 <main class="book wide" id="book">
   <div class="book-head">
-    <span class="eyebrow">Book your free call</span>
-    <h1><span class="l1">The next <span class="hl">₹1 Cr a month</span> for your DTC brand.</span> <span class="l2">Book your free Scaling Call below</span></h1>
+    <h1>Book your free Scaling Call</h1>
     <p class="sub">Pick a time that works. No obligation. You'll walk out with at least one growth idea you can use today.</p>
-    <ul class="reassure">
-      <li><svg width="17" height="17" aria-hidden="true"><use href="#i-check"/></svg>Free 45-minute call</li>
-      <li><svg width="17" height="17" aria-hidden="true"><use href="#i-check"/></svg>For DTC brands doing ₹15L+ a month</li>
-    </ul>
   </div>
 
   <p class="disclaimer"><b>DISCLAIMER:</b> This is NOT for you if your brand's revenue is under ₹15 lakhs per month. Your call will be cancelled.</p>
