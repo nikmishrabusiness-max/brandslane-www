@@ -1,0 +1,1180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brandslane · The next ₹1 Cr/month for challenger DTC brands</title>
+<meta name="description" content="For DTC brands doing ₹15L+ a month. One team for paid ads, creatives, website, retention and AI search. 300+ brands, ₹600 Cr+ in revenue created.">
+<!-- Not live yet: remove this line when the page is published -->
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="Content/brand/brandslane-logo.png">
+<link rel="apple-touch-icon" href="Content/brand/brandslane-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<!-- Meta Pixel and Microsoft Clarity load from CONFIG at the bottom of the page -->
+<style>
+/* Brandslane authority page. White, soft cards, bold headings (like our Authority pages), with touches from hello.brandslane.co.
+   Orange: call-to-action buttons, one phrase in four headings, and the small dot above each heading. Nothing else. */
+:root{
+  --cta:#e5482a; --cta-deep:#c93a1e; --hl:#e5482a;
+  --ink:#14171c; --text:#3a404a; --muted:#646b77; --quiet:#8a909a; --line:#e5e7eb; --soft:#f6f7f9; --white:#fff;
+  --dark:#121519; --dark-2:#1b1f25; --dark-line:#2a2f37; --dark-text:#c6cbd3;
+  --green:#15803d; --green-wash:#e9f7ef; --red:#b42318; --red-wash:#fdeeec;
+  --font:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  --r:10px; --r-lg:18px;
+  --shadow:0 1px 2px rgba(20,23,28,.05),0 8px 24px rgba(20,23,28,.06);
+  --shadow-lg:0 2px 6px rgba(20,23,28,.07),0 24px 60px rgba(20,23,28,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--text);font:400 16.5px/1.6 var(--font);font-variant-numeric:tabular-nums;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--font);color:var(--ink);margin:0;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(31px,3.5vw,49px);line-height:1.13;letter-spacing:-.034em}
+h2{font-size:clamp(28px,3.1vw,42px);line-height:1.17;letter-spacing:-.03em}
+h3{font-size:19px;line-height:1.3;letter-spacing:-.012em}
+p{margin:0}
+.wrap{max-width:1140px;margin:0 auto;padding-inline:24px}
+.wrap.wide{max-width:1240px}
+section{padding-block:96px}
+.soft{background:var(--soft)}
+.dark{background:var(--dark);color:var(--dark-text)}
+.dark h2,.dark h3{color:#fff}
+.sec-head{display:flex;flex-direction:column;gap:14px;max-width:760px;margin:0 auto 52px;text-align:center}
+.sec-head p{color:var(--muted);font-size:17.5px;text-wrap:balance}
+.hl{color:var(--hl)}
+.eyebrow{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 14.5px/1.3 var(--font);color:var(--muted)}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--hl)}
+.dark .eyebrow{color:var(--dark-text)}
+.dark .sec-head p{color:var(--dark-text)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--cta);color:#fff;text-decoration:none;font:700 16.5px/1 var(--font);padding:18px 28px;border-radius:var(--r);box-shadow:0 6px 18px rgba(229,72,42,.22);transition:transform .15s,background .15s;border:0;cursor:pointer}
+.btn:hover{background:var(--cta-deep);transform:translateY(-1px)}
+.btn:focus-visible,summary:focus-visible,[data-zoom]:focus-visible,.tl-dot:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.dark .btn:focus-visible{outline-color:#fff}
+.btn svg{flex:none}
+.btn-sm{font-size:14.5px;padding:12px 18px;box-shadow:none}
+.btn-line{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px #d3d6db}
+.btn-line:hover{background:var(--soft)}
+.cta-row{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:52px;text-align:center}
+.cta-row small{color:var(--muted);font-size:14.5px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{max-width:1240px;display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{height:34px;width:auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand span{font:800 18px/1 var(--font);color:var(--ink);letter-spacing:-.02em;white-space:nowrap}
+.nav .nav-cta{white-space:nowrap}
+.nav .cta-short{display:none}
+
+/* hero */
+.hero{padding-block:60px 64px;background:linear-gradient(180deg,var(--soft) 0%,var(--white) 78%)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:60px;align-items:center}
+.qual{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);color:var(--ink);font:600 14.5px/1.35 var(--font);padding:8px 14px;border-radius:999px;margin-bottom:20px}
+.qual i{width:8px;height:8px;border-radius:50%;background:#22a45d;flex:none}
+.hero h1{margin-bottom:24px;text-wrap:pretty}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-list{list-style:none;margin:0 0 34px;padding:0;display:flex;flex-direction:column;gap:12px}
+.hero-list li{display:grid;grid-template-columns:22px 1fr;gap:11px;font-size:17px;line-height:1.5;color:var(--ink)}
+.hero-list svg{color:var(--green);margin-top:3px;width:19px;height:19px}
+.hero-note{margin-top:16px;font-size:14.5px;color:var(--muted)}
+
+/* numbers: a low rounded card, not a full-width belt */
+.stats{padding-block:0}
+.stats-card{max-width:1040px;margin:0 auto;background:var(--dark);border-radius:var(--r-lg);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:22px 20px;box-shadow:var(--shadow-lg)}
+.stats-card div{padding:2px 18px;text-align:center}
+.stats-card div + div{border-left:1px solid rgba(255,255,255,.12)}
+.stats-card b{display:block;font:800 31px/1.15 var(--font);letter-spacing:-.03em;color:#fff;white-space:nowrap}
+.stats-card span{display:block;margin-top:3px;font-size:14px;line-height:1.4;color:var(--dark-text)}
+
+/* logos */
+.logos{padding-block:52px 76px}
+.logos-label{text-align:center;margin:0 0 24px;font:600 15.5px/1.4 var(--font);color:var(--ink)}
+.logos .track{gap:46px;padding-right:46px;animation-duration:120s}
+.logos .marquee.rev .track{animation-duration:132s}
+.logos .marquee + .marquee{margin-top:20px}
+.logos .track img{height:calc(var(--h,70px)*.5);width:auto;flex:none;filter:grayscale(1) contrast(1.25);opacity:.85}
+.logos .track img.pale{filter:grayscale(1) invert(1) brightness(2.4) invert(1)}
+.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track{display:flex;align-items:center;gap:52px;width:max-content;animation:mq 60s linear infinite;padding-right:52px}
+.marquee.rev .track{animation-direction:reverse;animation-duration:66s}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* results */
+.res-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.res{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.res-body{padding:24px 22px 20px;display:flex;flex-direction:column;gap:8px}
+.res-body .type{display:flex;align-items:center;justify-content:space-between;gap:8px;font:600 13.5px/1.3 var(--font);color:var(--muted)}
+.up{flex:none;background:var(--green-wash);color:var(--green);font:700 13px/1 var(--font);padding:6px 8px;border-radius:6px;white-space:nowrap}
+.res-body .big{font:800 23.5px/1.2 var(--font);color:var(--ink);letter-spacing:-.024em}
+.res-body .big i{display:block;font-style:normal}
+.res-body p{font-size:15px;line-height:1.5}
+.res-shot{margin-top:auto;aspect-ratio:4/3;background:#fff;border-top:1px solid var(--line);overflow:hidden;cursor:zoom-in;position:relative}
+.res-shot img{width:100%;height:100%;object-fit:contain;object-position:center;padding:10px}
+.zoom{position:absolute;right:8px;bottom:8px;background:rgba(255,255,255,.94);border:1px solid var(--line);color:var(--muted);font-size:11.5px;padding:4px 8px;border-radius:6px;line-height:1.2}
+
+/* moving band of creatives, under the result cards */
+.band{margin-top:44px}
+.band .track{gap:14px;padding-right:14px;animation-duration:95s}
+.band .marquee{-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.band video{display:block;height:300px;width:169px;flex:none;object-fit:cover;border-radius:var(--r);background:#e9e8e5}
+.band + .wrap .cta-row{margin-top:44px}
+
+/* problems */
+.pt-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.pt{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);padding:24px 20px;display:flex;flex-direction:column;gap:12px}
+.pt-ico{width:46px;height:46px;border-radius:12px;background:var(--soft);color:var(--ink);display:flex;align-items:center;justify-content:center;margin-bottom:4px}
+.pt-pain{font:700 19.5px/1.24 var(--font);color:var(--ink);letter-spacing:-.018em}
+.pt-desc{font-size:15px;line-height:1.55}
+
+/* what changes */
+.ba{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.ba-head,.ba-row{display:grid;grid-template-columns:minmax(0,.8fr) 52px minmax(0,1.2fr);align-items:center}
+.ba-head div{font:600 14.5px/1.3 var(--font);color:var(--muted);padding-bottom:2px}
+.ba-head .then{color:var(--ink);font-weight:700;padding-left:24px}
+.ba-row .now{color:var(--muted);font-size:15.5px;line-height:1.5}
+.ba-row .then{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:17px 24px;color:var(--ink);font:700 19px/1.35 var(--font);letter-spacing:-.014em}
+.ba-row .then small{display:block;margin-top:5px;font:500 14.5px/1.45 var(--font);letter-spacing:0;color:var(--muted)}
+.ba-row .ar{display:flex;justify-content:center;color:#a3a9b2}
+
+/* case studies */
+.cases{display:flex;flex-direction:column;gap:22px}
+.case{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow)}
+.case.s5,.case.s4{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.case-text{padding:38px 40px;display:flex;flex-direction:column;gap:18px}
+.case-lbl{align-self:flex-start;font:600 13.5px/1.2 var(--font);color:var(--text);background:var(--soft);border:1px solid var(--line);border-radius:7px;padding:7px 10px}
+.case-text h3{font-size:clamp(22px,2.1vw,28px);line-height:1.2;letter-spacing:-.03em}
+.case-steps{display:flex;flex-direction:column;gap:12px}
+.case-steps div{display:grid;grid-template-columns:100px 1fr;gap:14px;font-size:15.5px;line-height:1.55}
+.case-steps b{font-weight:700;color:var(--ink)}
+.case-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:4px}
+.case-metrics div{background:var(--soft);border-radius:10px;padding:14px}
+.case-metrics b{display:block;font:800 23px/1.15 var(--font);letter-spacing:-.025em;color:var(--ink)}
+.case-metrics span{display:block;margin-top:4px;font-size:13.5px;line-height:1.4;color:var(--muted)}
+.case-media{background:var(--soft);border-left:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;padding:26px}
+.shot{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#fff;cursor:zoom-in;position:relative}
+.shot img{width:100%;height:auto}
+.shot.pad img{padding:12px}
+
+/* testimonials */
+.wk-qs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.wk-q{grid-column:span 2;margin:0;background:var(--dark-2);border:1px solid var(--dark-line);border-radius:var(--r-lg);padding:28px 26px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.wk-q:nth-child(4){grid-column:2/span 2}
+.wk-q blockquote{margin:0;font-size:15.5px;line-height:1.6}
+.wk-q blockquote b{display:block;margin-bottom:10px;font:700 19px/1.36 var(--font);letter-spacing:-.015em;color:#fff}
+.wk-q figcaption{border-top:1px solid var(--dark-line);padding-top:16px;font-size:14px;line-height:1.45}
+.wk-q figcaption b{display:block;color:#fff;font-weight:700;font-size:15px}
+
+/* creatives */
+.wk-mix{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.wk-col{display:grid;gap:14px;align-content:start}
+.wk-mix video,.wk-mix img{display:block;width:100%;height:auto;object-fit:cover;border-radius:var(--r);background:#e9e8e5}
+.wk-mix video{aspect-ratio:9/16}
+.wk-mix img{aspect-ratio:4/5}
+
+/* first 90 days */
+.tl{position:relative;--p:0%}
+.tl-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;position:relative}
+.tl-line{position:absolute;left:22px;right:calc(100%/6 - 40px);top:21px;height:2px;background:#d9dce1}
+.tl-fill{position:absolute;left:0;top:0;bottom:0;width:var(--p);background:var(--ink);transition:width .6s ease}
+.tl-step{display:flex;flex-direction:column;align-items:flex-start;gap:8px;cursor:pointer;padding-right:8px}
+.tl-dot{width:44px;height:44px;border-radius:50%;background:#fff;border:2px solid #d9dce1;color:var(--muted);font:700 15.5px/1 var(--font);display:flex;align-items:center;justify-content:center;position:relative;z-index:1;transition:background .3s,border-color .3s,color .3s,box-shadow .3s;cursor:pointer;padding:0;margin-bottom:12px}
+.tl-step.done .tl-dot{border-color:var(--ink);color:var(--ink)}
+.tl-step.on .tl-dot{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 0 0 6px rgba(20,23,28,.09)}
+.tl-when{font:600 13.5px/1.3 var(--font);color:var(--muted)}
+.tl-step h3{font-size:18px;line-height:1.28}
+.tl-step p{font-size:14.5px;line-height:1.5}
+.tl-step ul{list-style:none;margin:6px 0 0;padding:12px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:7px;font-size:14px;line-height:1.4;color:var(--muted);width:100%}
+
+/* comparison */
+.cmp-wrap{border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+table.cmp{width:100%;border-collapse:collapse;font-size:16px;table-layout:fixed}
+.cmp col.c0{width:46%}
+.cmp th,.cmp td{padding:17px 20px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
+.cmp tr:last-child th,.cmp tr:last-child td{border-bottom:0}
+.cmp thead th{font:600 14.5px/1.3 var(--font);color:var(--muted)}
+.cmp th:first-child{text-align:left;font-weight:600;color:var(--ink);line-height:1.4}
+.cmp th small{display:block;font-size:14px;font-weight:400;color:var(--muted);margin-top:2px}
+.cmp .us{background:var(--soft)}
+.cmp-bl{display:inline-flex;align-items:center;gap:8px;font:800 17px/1 var(--font);letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
+.cmp-bl img{height:28px;width:28px}
+.cmp .y,.cmp .n{display:inline-flex;width:26px;height:26px;border-radius:50%;align-items:center;justify-content:center;vertical-align:middle}
+.cmp .y{color:var(--green)}
+.cmp .us .y{background:var(--green);color:#fff}
+.cmp .n{color:var(--red);opacity:.75}
+.cmp .s{font-size:14px;color:var(--muted)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* hero chart + commitments */
+.vsl{position:relative}
+.vsl-frame{border-radius:20px;overflow:hidden;background:#fff;cursor:zoom-in;box-shadow:var(--shadow-lg);border:1px solid var(--line);padding:38px 20px 42px}
+.vsl-frame img{width:100%;height:auto;max-height:470px;object-fit:contain}
+.chip{position:absolute;z-index:2;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 16px 10px 10px;box-shadow:0 10px 28px rgba(20,23,28,.14);font:500 13px/1.35 var(--font);color:var(--muted)}
+.chip b{display:block;font:800 16px/1.25 var(--font);color:var(--ink)}
+.chip .ci{width:36px;height:36px;border-radius:10px;flex:none;display:flex;align-items:center;justify-content:center;background:var(--green-wash);color:var(--green)}
+.chip.c1{top:-22px;left:-24px}
+.chip.c2{bottom:-24px;right:-18px}
+.guar{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.g-card,.area{border:1px solid var(--line);border-radius:var(--r-lg);padding:30px;display:flex;flex-direction:column;gap:16px}
+.g-card{background:#fff;box-shadow:var(--shadow)}
+.area{background:var(--soft)}
+.g-card h3,.area h3{font-size:21px}
+.cm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:4px;flex:1}
+.cm{background:var(--soft);border-radius:12px;padding:20px 18px;display:flex;flex-direction:column;gap:8px}
+.cm b{font:700 17.5px/1.28 var(--font);color:var(--ink);letter-spacing:-.012em}
+.cm p{font-size:14.5px;line-height:1.55}
+
+
+/* faq */
+.faq2{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:80px;align-items:start}
+.faq2-side{display:flex;flex-direction:column;align-items:flex-start;gap:14px;position:sticky;top:104px}
+.faq2-side h2{font-size:clamp(26px,2.5vw,34px)}
+.faq2-side p{color:var(--muted)}
+.faq2-side .btn{margin-top:10px}
+.faq2-list details{border-bottom:1px solid #dddbd7}
+.faq2-list details:first-child{border-top:1px solid #dddbd7}
+.faq2-list summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:19px 0;font:500 17px/1.4 var(--font);color:var(--ink);letter-spacing:-.008em}
+.faq2-list summary::-webkit-details-marker{display:none}
+.faq2-list summary::after{content:"";flex:none;width:8px;height:8px;margin:-4px 4px 0 0;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(45deg);transition:transform .2s}
+.faq2-list details[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.faq2-list details p{padding:0 48px 22px 0;font-size:16px}
+
+/* who */
+.who{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px}
+.who-col{padding:32px 34px 34px;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow)}
+.who-col.yes{border-color:#c4e4d0}
+.who-col h3{font-size:20px;letter-spacing:-.02em}
+.who-col ul{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-direction:column;gap:14px}
+.who-col li{display:grid;grid-template-columns:18px 1fr;gap:12px;font-size:16px;line-height:1.5}
+.who-col li b{color:var(--ink);font-weight:700}
+.who-col .mk{margin-top:4px;color:var(--green)}
+.no .mk{color:var(--red);opacity:.75}
+
+/* close + footer */
+.final{text-align:center;padding-block:104px 40px}
+.final h2{max-width:720px;margin:0 auto 32px}
+.foot{margin-top:92px;border-top:1px solid var(--dark-line);padding-top:30px;display:flex;flex-direction:column;align-items:center;gap:14px;font-size:13.5px;color:#918c83}
+.foot a{color:#cbc7bf}
+.foot .logo{height:30px}
+.foot p{max-width:760px}
+
+/* sticky mobile bar + lightbox */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:none;align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%);transition:transform .25s}
+.sticky.show{transform:none}
+.sticky span{font-size:13.5px;color:var(--ink);line-height:1.3}
+.sticky .btn{padding:14px 16px;font-size:15px;width:auto;white-space:nowrap}
+.sticky .btn span{color:#fff;font-size:inherit}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(20,17,12,.9);display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-height:90vh;max-width:min(1200px,100%);border-radius:var(--r);background:#fff}
+.lb.multi{flex-direction:column;gap:12px;overflow:auto}
+.lb.multi img{max-height:44vh}
+.lb-x{position:absolute;top:14px;right:18px;color:#fff;font:400 34px/1 var(--font);opacity:.8}
+
+@media (max-width:1100px){
+  .res-grid{grid-template-columns:1fr 1fr}
+  .pt-grid{grid-template-columns:1fr;gap:12px}
+  .pt{display:grid;grid-template-columns:46px 1fr;gap:4px 14px;padding:20px}
+  .pt-ico{grid-row:1/3;margin:0}
+  .guar{grid-template-columns:1fr}
+  .tl-steps{grid-template-columns:1fr;gap:34px}
+  .tl-line{left:21px;right:auto;top:22px;bottom:120px;width:1px;height:auto}
+  .tl-fill{width:auto;right:0;height:var(--p);bottom:auto;transition:height .6s ease}
+  .tl-step{display:grid;grid-template-columns:44px 1fr;column-gap:16px;row-gap:5px;align-items:start}
+  .tl-dot{grid-row:1/6;margin:0}
+  .tl-step ul{margin-top:8px}
+}
+@media (max-width:960px){
+  .hero-grid,.case,.case.s4,.case.s5,.who{grid-template-columns:1fr}
+  .hero-grid{gap:44px}
+  .case-media{border-left:0;border-top:1px solid var(--line)}
+  .wk-qs{grid-template-columns:1fr 1fr}
+  .wk-q,.wk-q:nth-child(4){grid-column:auto}
+  .wk-mix{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .wk-col:nth-child(n+5){display:none}
+  .cm-grid{grid-template-columns:1fr}
+  .faq2{grid-template-columns:1fr;gap:32px}
+  .faq2-side{position:static}
+  .chip.c1{left:-8px}.chip.c2{right:-8px}
+}
+@media (max-width:680px){
+  body{font-size:16px}
+  section{padding-block:64px}
+  .wrap{padding-inline:18px}
+  .sec-head{margin-bottom:32px;gap:12px}
+  .sec-head p{font-size:16px}
+  .btn{width:100%}
+  .nav .btn{width:auto}
+  .nav .wrap{height:60px}
+  .hero{padding-block:36px 52px}
+  .qual{margin-bottom:16px;font-size:13.5px}
+  .vsl-frame{padding:30px 10px 34px}
+  .chip{padding:7px 12px 7px 7px;font-size:11.5px;gap:8px}
+  .chip b{font-size:13.5px}
+  .chip .ci{width:28px;height:28px;border-radius:8px}
+  .chip.c1{top:-18px;left:8px}.chip.c2{bottom:-20px;right:8px}
+  .hero h1{margin-bottom:22px}
+  .stats-card{padding:16px 4px}
+  .stats-card div{padding:0 8px}
+  .stats-card b{font-size:20px}
+  .stats-card span{font-size:12px;line-height:1.3}
+  .logos{padding-block:36px 56px}
+  .logos-label{font-size:14px;margin-bottom:20px}
+  .g-card,.area{padding:24px 18px}
+  .res-grid{grid-template-columns:1fr;gap:14px}
+  .logos .track{gap:32px;padding-right:32px}
+  .logos .track img{height:calc(var(--h,70px)*.42)}
+  .logos .marquee + .marquee{margin-top:16px}
+  .band{margin-top:32px}
+  .band video{height:240px;width:135px}
+  .band .track{gap:10px;padding-right:10px}
+  .cta-row{margin-top:36px}
+  .ba-head{display:none}
+  .ba-row{grid-template-columns:1fr;gap:8px}
+  .ba-row + .ba-row{margin-top:10px}
+  .ba-row .then{padding:16px 18px}
+  .ba-row .ar{display:none}
+  .ba-row .now{font-size:15px}
+  .ba-row .then{font-size:18px}
+  .case-text{padding:26px 20px}
+  .case-steps div{grid-template-columns:1fr;gap:1px}
+  .case-metrics{gap:8px}
+  .case-metrics div{padding:10px}
+  .case-metrics b{font-size:19px}
+  .case-metrics span{font-size:12.5px}
+  .case-media{padding:16px}
+  .wk-qs{grid-template-columns:1fr;gap:12px}
+  .wk-q{padding:24px 20px;gap:20px}
+  .wk-mix{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .wk-col{gap:8px}
+  .wk-col:nth-child(n+4){display:none}
+  .wk-mix video,.wk-mix img{border-radius:10px}
+  .cmp col.c0{width:34%}
+  .cmp col.c1{width:27%}
+  .cmp-bl{font-size:12.5px;gap:4px}
+  .cmp-bl img{height:17px;width:17px}
+  .cmp thead th{padding-inline:2px}
+  .cmp th,.cmp td{padding:14px 6px}
+  .cmp th:first-child{padding-left:14px;font-size:14.5px}
+  .cmp th small{font-size:12.5px;line-height:1.35}
+  .cmp thead th{font-size:11.5px;line-height:1.25}
+  .cmp .s{font-size:12px}
+  .faq2-list summary{font-size:16px;padding:17px 0}
+  .faq2-list details p{padding-right:16px;font-size:15.5px}
+  .who-col{padding:26px 20px}
+  .final{padding-block:72px 96px}
+  .foot{margin-top:64px}
+  .sticky{display:flex}
+}
+@media (max-width:520px){
+  .nav .nav-cta .cta-label{display:none}
+  .nav .nav-cta .cta-short{display:inline}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+  /* logos and creatives keep drifting, just slower */
+  .track{animation-duration:140s!important}
+  .logos .marquee .track{animation-duration:200s!important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-cross" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h13M12 5l7 7-7 7"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#" class="brand" aria-label="Brandslane home"><img class="logo" src="Content/brand/brandslane-logo.png" alt="" width="331" height="331"><span>Brandslane</span></a>
+    <a href="book-a-call.html" class="btn btn-sm cta nav-cta"><span class="cta-label">Book My Free Scaling Call</span><span class="cta-short">Book Free Call</span></a>
+  </div>
+</header>
+
+<main>
+
+<!-- 01 HERO -->
+<section class="hero">
+  <div class="wrap wide hero-grid">
+    <div>
+      <span class="qual"><i></i>For DTC brands doing ₹15L+ a month</span>
+      <h1>We bring the next <span class="hl">₹1&nbsp;Cr/month revenue jump</span> for Challenger DTC Brands</h1>
+      <ul class="hero-list">
+        <li><svg width="22" height="22"><use href="#i-check"/></svg><span>300+ brands and ₹600 Cr+ in revenue created, across 15+ niches.</span></li>
+        <li><svg width="22" height="22"><use href="#i-check"/></svg><span>One team for your paid ads, creatives, website and retention.</span></li>
+        <li><svg width="22" height="22"><use href="#i-check"/></svg><span>E-commerce is what we do: close to 7&nbsp;years of scaling DTC brands.</span></li>
+        <li><svg width="22" height="22"><use href="#i-check"/></svg><span>AI ad films, AI developments and AI search visibility (AEO and GEO), done in the same team.</span></li>
+        <li><svg width="22" height="22"><use href="#i-check"/></svg><span>We consult and lead you from the front, from seasonal plans to growth guidance.</span></li>
+      </ul>
+      <div class="hero-ctas"><a href="book-a-call.html" class="btn cta"><span class="cta-label">Book My Free Scaling Call</span> <svg width="18" height="18"><use href="#i-arrow"/></svg></a><a href="#cases" class="btn btn-line">See case studies</a></div>
+      <p class="hero-note">A free call about your brand. You leave with at least one growth idea you can use today.</p>
+    </div>
+
+    <div class="vsl">
+      <div class="vsl-frame" data-zoom="Content/hero/shopify-6-8cr-month.png" role="button" tabindex="0" aria-label="See the Shopify screenshot full size">
+        <img src="Content/hero/shopify-6-8cr-month.png" alt="Shopify: ₹6,80,96,800 in gross sales, 1 to 31 October 2026, up 69% on the month before" width="760" height="716">
+      </div>
+      <div class="chip c1"><span class="ci"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M21 7v5h-5"/></svg></span><span><b>₹6.8 Cr in one month</b>Men's luxury brand</span></div>
+      <div class="chip c2"><span class="ci"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span><span><b>₹82L in a single day</b>Men's luxury, 23 Oct 2026</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 NUMBERS -->
+<section class="stats" aria-label="Brandslane in numbers">
+  <div class="wrap">
+    <div class="stats-card">
+      <div><b>₹600 Cr+</b><span>in revenue created</span></div>
+      <div><b>300+</b><span>brands helped to grow</span></div>
+      <div><b>15+</b><span>niches, fashion to food</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 LOGO MARQUEE -->
+<section class="logos" aria-label="Brands we've helped grow">
+  <p class="logos-label">Brands we've helped grow</p>
+  <div class="marquee"><div class="track">
+    <img class="pale" src="Content/logos/logo-01.png" alt="Gehna" width="296" height="240" style="--h:70px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-06.png" alt="Cookd" width="760" height="187" style="--h:38px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-10.png" alt="Ogio" width="327" height="62" style="--h:34px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-15.png" alt="Necesera" width="760" height="119" style="--h:31px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-19.png" alt="Yaan Man" width="221" height="240" style="--h:74px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-23.png" alt="GlamZei" width="662" height="178" style="--h:40px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-28.png" alt="Pink Moon" width="414" height="240" style="--h:59px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-32.png" alt="Prakrithi by Ramya" width="682" height="145" style="--h:39px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-36.png" alt="Mahila" width="713" height="190" style="--h:40px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-05.png" alt="Bummer" width="735" height="152" style="--h:35px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-09.png" alt="Doki" width="467" height="240" style="--h:50px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-14.png" alt="Wine Online" width="225" height="225" style="--h:67px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-18.png" alt="Ripped Up Nutrition" width="760" height="157" style="--h:35px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-22.png" alt="Jynara" width="376" height="103" style="--h:41px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-26.png" alt="Jagdish" width="390" height="240" style="--h:55px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-31.svg" alt="Argos" width="138" height="32" style="--h:37px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-35.png" alt="Chowkhat" width="591" height="240" style="--h:49px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-01.png" alt="" aria-hidden="true" width="296" height="240" style="--h:70px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-06.png" alt="" aria-hidden="true" width="760" height="187" style="--h:38px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-10.png" alt="" aria-hidden="true" width="327" height="62" style="--h:34px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-15.png" alt="" aria-hidden="true" width="760" height="119" style="--h:31px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-19.png" alt="" aria-hidden="true" width="221" height="240" style="--h:74px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-23.png" alt="" aria-hidden="true" width="662" height="178" style="--h:40px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-28.png" alt="" aria-hidden="true" width="414" height="240" style="--h:59px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-32.png" alt="" aria-hidden="true" width="682" height="145" style="--h:39px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-36.png" alt="" aria-hidden="true" width="713" height="190" style="--h:40px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-05.png" alt="" aria-hidden="true" width="735" height="152" style="--h:35px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-09.png" alt="" aria-hidden="true" width="467" height="240" style="--h:50px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-14.png" alt="" aria-hidden="true" width="225" height="225" style="--h:67px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-18.png" alt="" aria-hidden="true" width="760" height="157" style="--h:35px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-22.png" alt="" aria-hidden="true" width="376" height="103" style="--h:41px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-26.png" alt="" aria-hidden="true" width="390" height="240" style="--h:55px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-31.svg" alt="" aria-hidden="true" width="138" height="32" style="--h:37px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-35.png" alt="" aria-hidden="true" width="591" height="240" style="--h:49px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-01.png" alt="" aria-hidden="true" width="296" height="240" style="--h:70px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-06.png" alt="" aria-hidden="true" width="760" height="187" style="--h:38px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-10.png" alt="" aria-hidden="true" width="327" height="62" style="--h:34px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-15.png" alt="" aria-hidden="true" width="760" height="119" style="--h:31px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-19.png" alt="" aria-hidden="true" width="221" height="240" style="--h:74px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-23.png" alt="" aria-hidden="true" width="662" height="178" style="--h:40px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-28.png" alt="" aria-hidden="true" width="414" height="240" style="--h:59px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-32.png" alt="" aria-hidden="true" width="682" height="145" style="--h:39px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-36.png" alt="" aria-hidden="true" width="713" height="190" style="--h:40px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-05.png" alt="" aria-hidden="true" width="735" height="152" style="--h:35px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-09.png" alt="" aria-hidden="true" width="467" height="240" style="--h:50px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-14.png" alt="" aria-hidden="true" width="225" height="225" style="--h:67px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-18.png" alt="" aria-hidden="true" width="760" height="157" style="--h:35px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-22.png" alt="" aria-hidden="true" width="376" height="103" style="--h:41px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-26.png" alt="" aria-hidden="true" width="390" height="240" style="--h:55px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-31.svg" alt="" aria-hidden="true" width="138" height="32" style="--h:37px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-35.png" alt="" aria-hidden="true" width="591" height="240" style="--h:49px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-01.png" alt="" aria-hidden="true" width="296" height="240" style="--h:70px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-06.png" alt="" aria-hidden="true" width="760" height="187" style="--h:38px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-10.png" alt="" aria-hidden="true" width="327" height="62" style="--h:34px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-15.png" alt="" aria-hidden="true" width="760" height="119" style="--h:31px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-19.png" alt="" aria-hidden="true" width="221" height="240" style="--h:74px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-23.png" alt="" aria-hidden="true" width="662" height="178" style="--h:40px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-28.png" alt="" aria-hidden="true" width="414" height="240" style="--h:59px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-32.png" alt="" aria-hidden="true" width="682" height="145" style="--h:39px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-36.png" alt="" aria-hidden="true" width="713" height="190" style="--h:40px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-05.png" alt="" aria-hidden="true" width="735" height="152" style="--h:35px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-09.png" alt="" aria-hidden="true" width="467" height="240" style="--h:50px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-14.png" alt="" aria-hidden="true" width="225" height="225" style="--h:67px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-18.png" alt="" aria-hidden="true" width="760" height="157" style="--h:35px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-22.png" alt="" aria-hidden="true" width="376" height="103" style="--h:41px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-26.png" alt="" aria-hidden="true" width="390" height="240" style="--h:55px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-31.svg" alt="" aria-hidden="true" width="138" height="32" style="--h:37px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-35.png" alt="" aria-hidden="true" width="591" height="240" style="--h:49px" loading="lazy" decoding="async">
+  </div></div>
+  <div class="marquee rev"><div class="track">
+    <img src="Content/logos/logo-03.png" alt="Elinor Jewels" width="327" height="153" style="--h:57px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-08.png" alt="Casual Lads" width="760" height="141" style="--h:33px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-12.png" alt="Basil" width="468" height="158" style="--h:45px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-17.png" alt="Neesh Perfumes" width="483" height="131" style="--h:40px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-21.png" alt="Client brand" width="111" height="204" style="--h:74px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-25.png" alt="Cray" width="311" height="114" style="--h:42px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-30.png" alt="Tezzo" width="716" height="154" style="--h:36px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-34.png" alt="LoveGen" width="690" height="69" style="--h:26px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-02.png" alt="Bombay Sweet Shop" width="615" height="240" style="--h:44px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-07.png" alt="Swiss Time House" width="336" height="205" style="--h:61px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-11.png" alt="Raahi Parfums" width="195" height="78" style="--h:53px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-16.png" alt="Murshmallow" width="420" height="240" style="--h:63px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-20.png" alt="Client brand" width="176" height="240" style="--h:67px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-24.png" alt="Plan B" width="223" height="77" style="--h:46px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-29.png" alt="Label Aarna" width="687" height="96" style="--h:31px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-33.png" alt="The Woke Collection" width="215" height="77" style="--h:50px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-03.png" alt="" aria-hidden="true" width="327" height="153" style="--h:57px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-08.png" alt="" aria-hidden="true" width="760" height="141" style="--h:33px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-12.png" alt="" aria-hidden="true" width="468" height="158" style="--h:45px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-17.png" alt="" aria-hidden="true" width="483" height="131" style="--h:40px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-21.png" alt="" aria-hidden="true" width="111" height="204" style="--h:74px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-25.png" alt="" aria-hidden="true" width="311" height="114" style="--h:42px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-30.png" alt="" aria-hidden="true" width="716" height="154" style="--h:36px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-34.png" alt="" aria-hidden="true" width="690" height="69" style="--h:26px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-02.png" alt="" aria-hidden="true" width="615" height="240" style="--h:44px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-07.png" alt="" aria-hidden="true" width="336" height="205" style="--h:61px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-11.png" alt="" aria-hidden="true" width="195" height="78" style="--h:53px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-16.png" alt="" aria-hidden="true" width="420" height="240" style="--h:63px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-20.png" alt="" aria-hidden="true" width="176" height="240" style="--h:67px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-24.png" alt="" aria-hidden="true" width="223" height="77" style="--h:46px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-29.png" alt="" aria-hidden="true" width="687" height="96" style="--h:31px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-33.png" alt="" aria-hidden="true" width="215" height="77" style="--h:50px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-03.png" alt="" aria-hidden="true" width="327" height="153" style="--h:57px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-08.png" alt="" aria-hidden="true" width="760" height="141" style="--h:33px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-12.png" alt="" aria-hidden="true" width="468" height="158" style="--h:45px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-17.png" alt="" aria-hidden="true" width="483" height="131" style="--h:40px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-21.png" alt="" aria-hidden="true" width="111" height="204" style="--h:74px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-25.png" alt="" aria-hidden="true" width="311" height="114" style="--h:42px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-30.png" alt="" aria-hidden="true" width="716" height="154" style="--h:36px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-34.png" alt="" aria-hidden="true" width="690" height="69" style="--h:26px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-02.png" alt="" aria-hidden="true" width="615" height="240" style="--h:44px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-07.png" alt="" aria-hidden="true" width="336" height="205" style="--h:61px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-11.png" alt="" aria-hidden="true" width="195" height="78" style="--h:53px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-16.png" alt="" aria-hidden="true" width="420" height="240" style="--h:63px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-20.png" alt="" aria-hidden="true" width="176" height="240" style="--h:67px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-24.png" alt="" aria-hidden="true" width="223" height="77" style="--h:46px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-29.png" alt="" aria-hidden="true" width="687" height="96" style="--h:31px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-33.png" alt="" aria-hidden="true" width="215" height="77" style="--h:50px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-03.png" alt="" aria-hidden="true" width="327" height="153" style="--h:57px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-08.png" alt="" aria-hidden="true" width="760" height="141" style="--h:33px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-12.png" alt="" aria-hidden="true" width="468" height="158" style="--h:45px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-17.png" alt="" aria-hidden="true" width="483" height="131" style="--h:40px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-21.png" alt="" aria-hidden="true" width="111" height="204" style="--h:74px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-25.png" alt="" aria-hidden="true" width="311" height="114" style="--h:42px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-30.png" alt="" aria-hidden="true" width="716" height="154" style="--h:36px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-34.png" alt="" aria-hidden="true" width="690" height="69" style="--h:26px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-02.png" alt="" aria-hidden="true" width="615" height="240" style="--h:44px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-07.png" alt="" aria-hidden="true" width="336" height="205" style="--h:61px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-11.png" alt="" aria-hidden="true" width="195" height="78" style="--h:53px" loading="lazy" decoding="async">
+    <img class="pale" src="Content/logos/logo-16.png" alt="" aria-hidden="true" width="420" height="240" style="--h:63px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-20.png" alt="" aria-hidden="true" width="176" height="240" style="--h:67px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-24.png" alt="" aria-hidden="true" width="223" height="77" style="--h:46px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-29.png" alt="" aria-hidden="true" width="687" height="96" style="--h:31px" loading="lazy" decoding="async">
+    <img src="Content/logos/logo-33.png" alt="" aria-hidden="true" width="215" height="77" style="--h:50px" loading="lazy" decoding="async">
+  </div></div>
+</section>
+
+<!-- 04 RESULTS -->
+<section class="soft" id="results">
+  <div class="wrap wide">
+    <div class="sec-head">
+      <span class="eyebrow">Results</span>
+      <h2>What it looks like for <span class="hl">brands like yours</span></h2>
+      <p>Straight from our clients' Shopify dashboards. Tap a screenshot to see it full size.</p>
+    </div>
+    <div class="res-grid">
+      <article class="res">
+        <div class="res-body"><span class="type">Fragrance brand<span class="up">↑ 202%</span></span><span class="big">₹21.8 crore in sales <i>in 22 months</i></span><p>Up 202% on the 22 months before. January 2025 to October 2026.</p></div>
+        <div class="res-shot fit" data-zoom="Content/results/fragrance-21-8cr.png" role="button" tabindex="0"><img src="Content/results/fragrance-21-8cr.png" alt="Shopify: ₹21,82,12,086 in total sales, 1 Jan 2025 to 30 Oct 2026, up 202%" loading="lazy" width="1082" height="754"><span class="zoom">Tap to enlarge</span></div>
+      </article>
+      <article class="res">
+        <div class="res-body"><span class="type">Personal care brand<span class="up">↑ 244%</span></span><span class="big">From ₹1.45 crore to <i>₹3 crore+ a month</i></span><p>In 10 months. ₹28.5 crore in sales across the full year, up 244%.</p></div>
+        <div class="res-shot" data-zoom="Content/results/personal-care-3cr.png" role="button" tabindex="0"><img src="Content/results/personal-care-3cr.png" alt="Shopify: ₹28,52,81,508 in total sales, 1 Feb 2025 to 31 Jan 2026, up 244%" loading="lazy" width="904" height="652"><span class="zoom">Tap to enlarge</span></div>
+      </article>
+      <article class="res">
+        <div class="res-body"><span class="type">Ethnic wear brand<span class="up">↑ 658%</span></span><span class="big">From under ₹1 lakh to <i>₹16 lakh a day</i></span><p>In 3 weeks. ₹1.7 crore in sales from 1 to 28 October, up 658%.</p></div>
+        <div class="res-shot fit" data-zoom="Content/results/ethnic-wear-16l-day.png" role="button" tabindex="0"><img src="Content/results/ethnic-wear-16l-day.png" alt="Shopify: ₹1,70,82,858 in total sales, 1 to 28 October, up 658%" loading="lazy" width="884" height="637"><span class="zoom">Tap to enlarge</span></div>
+      </article>
+      <article class="res">
+        <div class="res-body"><span class="type">Kids products brand<span class="up">↑ 1.2K%</span></span><span class="big">From ₹19 lakh to <i>₹88 lakh a month</i></span><p>In 11 months. ₹4.9 crore in sales across the year.</p></div>
+        <div class="res-shot fit" data-zoom="Content/results/kids-88l.png" role="button" tabindex="0"><img src="Content/results/kids-88l.png" alt="Shopify: ₹4,91,30,203 in total sales, 1 Jul 2024 to 29 Jun 2025" loading="lazy" width="942" height="608"><span class="zoom">Tap to enlarge</span></div>
+      </article>
+    </div>
+  </div>
+
+  <!-- Moving band of creatives. The list is written twice so the loop has no gap. -->
+  <div class="band"><div class="marquee"><div class="track">
+    <video muted loop playsinline preload="none" poster="Content/work/ai-product-film-02.jpg" data-src="Content/work/ai-product-film-02-loop.mp4" width="169" height="300" aria-label="AI product film"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/creator-ad-03.jpg" data-src="Content/work/creator-ad-03-loop.mp4" width="169" height="300" aria-label="Creator ad"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/product-film-02.jpg" data-src="Content/work/product-film-02-loop.mp4" width="169" height="300" aria-label="Product film"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/ai-product-film-07.jpg" data-src="Content/work/ai-product-film-07-loop.mp4" width="169" height="300" aria-label="AI product film"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/explainer-ad-01.jpg" data-src="Content/work/explainer-ad-01-loop.mp4" width="169" height="300" aria-label="Explainer ad"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/ai-product-film-08.jpg" data-src="Content/work/ai-product-film-08-loop.mp4" width="169" height="300" aria-label="AI product film"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/recipe-reel-01.jpg" data-src="Content/work/recipe-reel-01-loop.mp4" width="169" height="300" aria-label="Recipe reel"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/ai-product-film-10.jpg" data-src="Content/work/ai-product-film-10-loop.mp4" width="169" height="300" aria-label="AI product film"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/editorial-reel-02.jpg" data-src="Content/work/editorial-reel-02-loop.mp4" width="169" height="300" aria-label="Editorial reel"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/creator-ad-01.jpg" data-src="Content/work/creator-ad-01-loop.mp4" width="169" height="300" aria-label="Creator ad"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/product-film-03.jpg" data-src="Content/work/product-film-03-loop.mp4" width="169" height="300" aria-label="Product film"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/fashion-reel-02.jpg" data-src="Content/work/fashion-reel-02-loop.mp4" width="169" height="300" aria-label="Fashion reel"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/family-reel-01.jpg" data-src="Content/work/family-reel-01-loop.mp4" width="169" height="300" aria-label="Family reel"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/product-ad-01.jpg" data-src="Content/work/product-ad-01-loop.mp4" width="169" height="300" aria-label="Product ad"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/ai-product-film-02.jpg" data-src="Content/work/ai-product-film-02-loop.mp4" width="169" height="300" aria-hidden="true"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/creator-ad-03.jpg" data-src="Content/work/creator-ad-03-loop.mp4" width="169" height="300" aria-hidden="true"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/product-film-02.jpg" data-src="Content/work/product-film-02-loop.mp4" width="169" height="300" aria-hidden="true"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/ai-product-film-07.jpg" data-src="Content/work/ai-product-film-07-loop.mp4" width="169" height="300" aria-hidden="true"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/explainer-ad-01.jpg" data-src="Content/work/explainer-ad-01-loop.mp4" width="169" height="300" aria-hidden="true"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/ai-product-film-08.jpg" data-src="Content/work/ai-product-film-08-loop.mp4" width="169" height="300" aria-hidden="true"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/recipe-reel-01.jpg" data-src="Content/work/recipe-reel-01-loop.mp4" width="169" height="300" aria-hidden="true"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/ai-product-film-10.jpg" data-src="Content/work/ai-product-film-10-loop.mp4" width="169" height="300" aria-hidden="true"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/editorial-reel-02.jpg" data-src="Content/work/editorial-reel-02-loop.mp4" width="169" height="300" aria-hidden="true"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/creator-ad-01.jpg" data-src="Content/work/creator-ad-01-loop.mp4" width="169" height="300" aria-hidden="true"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/product-film-03.jpg" data-src="Content/work/product-film-03-loop.mp4" width="169" height="300" aria-hidden="true"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/fashion-reel-02.jpg" data-src="Content/work/fashion-reel-02-loop.mp4" width="169" height="300" aria-hidden="true"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/family-reel-01.jpg" data-src="Content/work/family-reel-01-loop.mp4" width="169" height="300" aria-hidden="true"></video>
+    <video muted loop playsinline preload="none" poster="Content/work/product-ad-01.jpg" data-src="Content/work/product-ad-01-loop.mp4" width="169" height="300" aria-hidden="true"></video>
+  </div></div></div>
+
+  <div class="wrap wide">
+    <div class="cta-row">
+      <a href="book-a-call.html" class="btn cta"><span class="cta-label">Book My Free Scaling Call</span> <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+      <small>On the call, we'll show you what these numbers could look like for your brand.</small>
+    </div>
+  </div>
+</section>
+
+<!-- 05 PROBLEMS -->
+<section id="problems">
+  <div class="wrap wide">
+    <div class="sec-head">
+      <span class="eyebrow">What was holding them back</span>
+      <h2>Five reasons your brand is stuck below ₹1 Cr</h2>
+      <p>Most brands we meet have a good product and two or three of these.</p>
+    </div>
+    <div class="pt-grid">
+      <div class="pt">
+        <span class="pt-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="13" height="13" rx="2"/><path d="M8 21h11a2 2 0 0 0 2-2V9"/><path d="M7 13l3-3 3 3"/></svg></span>
+        <span class="pt-pain">No creative compounding, and too few ads</span>
+        <p class="pt-desc">A few creatives run until they tire. The next ones start from zero, so what worked never carries forward.</p>
+      </div>
+      <div class="pt">
+        <span class="pt-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="19" r="2.5"/><path d="M9.5 6h1M13.5 6h1M6.5 9l1 2M17.5 9l-1 2"/></svg></span>
+        <span class="pt-pain">Account structure is too spread out</span>
+        <p class="pt-desc">The budget is split across too many campaigns and ad sets. None of them gets enough sales to learn from.</p>
+      </div>
+      <div class="pt">
+        <span class="pt-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2h5.2c0-.8.4-1.500 1-2A6 6 0 0 0 12 3z"/></svg></span>
+        <span class="pt-pain">No support in business strategy</span>
+        <p class="pt-desc">Brand communication, offer hacking, pricing, seasonal plans. You work all of it out alone.</p>
+      </div>
+      <div class="pt">
+        <span class="pt-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M18 8v5M18 16v.1"/></svg></span>
+        <span class="pt-pain">The team can't keep up</span>
+        <p class="pt-desc">The people who got you here are at full stretch. A bigger month just means more things slip.</p>
+      </div>
+      <div class="pt">
+        <span class="pt-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.500"/><rect x="14" y="3" width="7" height="7" rx="1.500"/><rect x="3" y="14" width="7" height="7" rx="1.500"/><rect x="14" y="14" width="7" height="7" rx="1.500"/></svg></span>
+        <span class="pt-pain">Revenue pillars not managed by one team</span>
+        <p class="pt-desc">Ads, creatives, website, WhatsApp and email sit with different people. You carry the messages between them.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 WHAT CHANGES -->
+<section class="soft" id="change">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">What changes</span>
+      <h2>Where you are now, and where you can be in 3 to 6 months</h2>
+      <p>What founders tell us on the first call, and what working with one team looks like.</p>
+    </div>
+    <div class="ba">
+      <div class="ba-head"><div class="now">Right now</div><div></div><div class="then">With Brandslane</div></div>
+      <div class="ba-row"><div class="now">Every month closes at about the same number, whatever you try.</div><div class="ar"><svg width="20" height="20"><use href="#i-arrow"/></svg></div><div class="then">Your monthly revenue moves up again.<small>A men's products brand went from ₹21L to ₹90L a month in 3 months</small></div></div>
+      <div class="ba-row"><div class="now">You see a big day during a sale, then it goes quiet.</div><div class="ar"><svg width="20" height="20"><use href="#i-arrow"/></svg></div><div class="then">Your normal day gets bigger.<small>An ethnic wear brand went from under ₹1L to ₹16L a day in 3 weeks</small></div></div>
+      <div class="ba-row"><div class="now">You are scared to raise the budget because ROAS might fall.</div><div class="ar"><svg width="20" height="20"><use href="#i-arrow"/></svg></div><div class="then">You spend more, and it still pays back.<small>₹60.2L of Meta ads brought a fragrance brand ₹1.67 Cr in a month</small></div></div>
+      <div class="ba-row"><div class="now">You find out an ad has died when sales drop.</div><div class="ar"><svg width="20" height="20"><use href="#i-arrow"/></svg></div><div class="then">The next batch of ads is already being made.<small>Your media buyer and creative strategist plan every batch from what sold in the last one</small></div></div>
+      <div class="ba-row"><div class="now">A good quarter is followed by a flat one.</div><div class="ar"><svg width="20" height="20"><use href="#i-arrow"/></svg></div><div class="then">Growth holds through the year.<small>A personal care brand did ₹27 Cr in 2025, up 287% on 2024</small></div></div>
+      <div class="ba-row"><div class="now">Buyers ask ChatGPT what to buy, and your brand doesn't come up.</div><div class="ar"><svg width="20" height="20"><use href="#i-arrow"/></svg></div><div class="then">AI search tools can find and understand your brand.<small>AEO and GEO work on your product pages and content</small></div></div>
+      <div class="ba-row"><div class="now">You brief the ads person, the editor and the website person separately.</div><div class="ar"><svg width="20" height="20"><use href="#i-arrow"/></svg></div><div class="then">You talk to one team.<small>Ads, creatives, WhatsApp, email, store and AI in one Slack channel</small></div></div>
+    </div>
+    <div class="cta-row">
+      <a href="book-a-call.html" class="btn cta"><span class="cta-label">Book My Free Scaling Call</span> <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 07 CASE STUDIES -->
+<section id="cases">
+  <div class="wrap wide">
+    <div class="sec-head">
+      <span class="eyebrow">Case studies</span>
+      <h2>6 brands and their numbers</h2>
+      <p>What was wrong, what we changed, and what came out of it.</p>
+    </div>
+    <div class="cases">
+
+      <article class="case s2">
+        <div class="case-text">
+          <span class="case-lbl">Women's loungewear and casual wear</span>
+          <h3>From ₹1 crore in 11 months to ₹1 crore a month</h3>
+          <div class="case-steps">
+            <div><b>Before</b><span>Struggling to sell profitably in a crowded niche.</span></div>
+            <div><b>What we did</b><span>Spent the first month with their team fixing their tech, business and product-fit issues, while ad tests ran alongside. Once sales climbed, we reworked the business again for better profits and a better product line.</span></div>
+            <div><b>After</b><span>₹7.9 crore in sales between 24 Aug 2023 and 31 Jul 2024. The 11 months before that had brought in about ₹1 crore. March, April and May 2024 each crossed ₹1 crore.</span></div>
+          </div>
+          <div class="case-metrics">
+            <div><b>₹7.9 Cr</b><span>in sales in 11 months</span></div>
+            <div><b>643%</b><span>growth on the 11 months before</span></div>
+            <div><b>3 in a row</b><span>months above ₹1 crore</span></div>
+          </div>
+        </div>
+        <div class="case-media">
+          <div class="shot" data-zoom="Content/cases/loungewear-7-9cr.png" role="button" tabindex="0"><img src="Content/cases/loungewear-7-9cr.png" alt="Shopify: ₹7,90,99,640 in total sales, 24 Aug 2023 to 31 Jul 2024, up 643%" loading="lazy" width="860" height="676"><span class="zoom">Tap to enlarge</span></div>
+        </div>
+      </article>
+
+      <article class="case s2">
+        <div class="case-text">
+          <span class="case-lbl">Personal care brand</span>
+          <h3>From ₹59 lakh to ₹1.8 crore a month in 4 months</h3>
+          <div class="case-steps">
+            <div><b>Before</b><span>Revenue was falling and the ads weren't profitable.</span></div>
+            <div><b>What we did</b><span>Profit first, then scale. The ads were profitable again in under 2 months, and we scaled from there.</span></div>
+            <div><b>After</b><span>₹59 lakh in April 2025. ₹1.8 crore in August. ₹6.2 crore in sales across the 5 months, up 139% on the 5 months before.</span></div>
+          </div>
+          <div class="case-metrics">
+            <div><b>₹1.8 Cr</b><span>in August, up from ₹59L in April</span></div>
+            <div><b>₹6.2 Cr</b><span>in sales in 5 months</span></div>
+            <div><b>Under 2</b><span>months to profitable ads</span></div>
+          </div>
+        </div>
+        <div class="case-media">
+          <div class="shot" style="width:100%;max-width:420px;margin-inline:auto" data-zoom="Content/cases/personal-care-1-8cr.png" role="button" tabindex="0"><img src="Content/cases/personal-care-1-8cr.png" alt="Shopify: ₹6,21,35,678 in total sales, 1 Apr to 31 Aug 2025, up 139%" loading="lazy" width="356" height="335"><span class="zoom">Tap to enlarge</span></div>
+        </div>
+      </article>
+
+      <article class="case s2">
+        <div class="case-text">
+          <span class="case-lbl">Ayurvedic personal care brand</span>
+          <h3>From ₹24 lakh to ₹78 lakh a month in 6 months</h3>
+          <div class="case-steps">
+            <div><b>Before</b><span>No stable ad structure yet, so ROAS wasn't consistent.</span></div>
+            <div><b>What we did</b><span>Built a stable account structure first. Then set up a hook and ideation system that kept winning creatives coming, fast enough to support the scale. Raised the average order value along the way, with retention running alongside the ads.</span></div>
+            <div><b>After</b><span>₹3.7 crore in sales from January to July 2024, with every month higher than the last.</span></div>
+          </div>
+          <div class="case-metrics">
+            <div><b>₹78L</b><span>in July, up from ₹24L in January</span></div>
+            <div><b>₹3.7 Cr</b><span>in sales in 7 months</span></div>
+            <div><b>6 of 6</b><span>months of growth in a row</span></div>
+          </div>
+        </div>
+        <div class="case-media">
+          <div class="shot" data-zoom="Content/cases/ayurvedic-78l.png" role="button" tabindex="0"><img src="Content/cases/ayurvedic-78l.png" alt="Shopify: ₹3,71,67,737 in total sales, 1 Jan to 31 Jul 2024, up 993%" loading="lazy" width="890" height="688"><span class="zoom">Tap to enlarge</span></div>
+        </div>
+      </article>
+
+      <article class="case s2">
+        <div class="case-text">
+          <span class="case-lbl">Men's products, new category</span>
+          <h3>From ₹21 lakh to ₹90 lakh a month in 3 months</h3>
+          <div class="case-steps">
+            <div><b>Before</b><span>A men's brand in a brand-new category, at ₹21 lakh in August 2025.</span></div>
+            <div><b>What we did</b><span>Made performance creatives at volume. They drove the growth.</span></div>
+            <div><b>After</b><span>₹90 lakh in November 2025. ₹3.58 crore in sales over the 6 months to January 2026, up 304% on the 6 months before.</span></div>
+          </div>
+          <div class="case-metrics">
+            <div><b>₹90L</b><span>in November, up from ₹21L in August</span></div>
+            <div><b>₹3.58 Cr</b><span>in sales in 6 months</span></div>
+            <div><b>304%</b><span>growth on the 6 months before</span></div>
+          </div>
+        </div>
+        <div class="case-media">
+          <div class="shot" data-zoom="Content/cases/mens-products-90l.png" role="button" tabindex="0"><img src="Content/cases/mens-products-90l.png" alt="Shopify: ₹3,58,33,586 in total sales, 1 Aug 2025 to 31 Jan 2026, up 304%" loading="lazy" width="909" height="774"><span class="zoom">Tap to enlarge</span></div>
+        </div>
+      </article>
+
+      <article class="case s5">
+        <div class="case-text">
+          <span class="case-lbl">Women's dresses</span>
+          <h3>From ₹29 lakh to ₹57 lakh a month, with ROAS up to 11x</h3>
+          <div class="case-steps">
+            <div><b>Before</b><span>A healthy 9x ROAS on small ad spends. The founder was worried that scaling would break it.</span></div>
+            <div><b>What we did</b><span>Took 30 days to set the account up for scale before raising spend. Wrote the ads around what makes the dresses different, so they connected with buyers.</span></div>
+            <div><b>After</b><span>Monthly sales doubled between November 2023 and June 2024, and ROAS went up to 11x instead of down.</span></div>
+          </div>
+          <div class="case-metrics">
+            <div><b>11x</b><span>ROAS, up from 9x</span></div>
+            <div><b>₹3.38 Cr</b><span>in sales in 8 months</span></div>
+            <div><b>23,887</b><span>orders, up 176%</span></div>
+          </div>
+        </div>
+        <div class="case-media">
+          <div class="shot" data-zoom="Content/cases/dresses-57l.png" role="button" tabindex="0"><img src="Content/cases/dresses-57l.png" alt="Shopify: ₹3,38,31,865 in total sales and 23,887 orders, November 2023 to June 2024" loading="lazy" width="1578" height="492"><span class="zoom">Tap to enlarge</span></div>
+        </div>
+      </article>
+
+      <article class="case s5">
+        <div class="case-text">
+          <span class="case-lbl">Luxury watch retailer</span>
+          <h3>₹9.8 crore in sales from Google Ads at 7.6x ROAS</h3>
+          <div class="case-steps">
+            <div><b>Before</b><span>Couldn't spend their ad budget profitably on high-priced watches, and had no single channel they could rely on.</span></div>
+            <div><b>What we did</b><span>Found the best-selling collection for each ad platform. Scaled Google Ads, with Meta supporting it.</span></div>
+            <div><b>After</b><span>₹9.8 crore in sales tracked on Google Ads from ₹1.3 crore of spend, between January 2023 and June 2024. The website was doing ₹1 crore a month within 8 months.</span></div>
+          </div>
+          <div class="case-metrics">
+            <div><b>7.6x</b><span>ROAS on Google Ads</span></div>
+            <div><b>12.9K</b><span>purchases</span></div>
+            <div><b>₹1.3 Cr</b><span>in ad spend</span></div>
+          </div>
+        </div>
+        <div class="case-media">
+          <div class="shot" data-zoom="Content/cases/luxury-watches-google.png" role="button" tabindex="0"><img src="Content/cases/luxury-watches-google.png" alt="Google Ads: 12.9K purchases, 98.7M in sales value, 13M cost, 7.61 value per cost, January 2023 to June 2024" loading="lazy" width="1600" height="533"><span class="zoom">Tap to enlarge</span></div>
+        </div>
+      </article>
+
+    </div>
+    <div class="cta-row">
+      <a href="book-a-call.html" class="btn cta"><span class="cta-label">Book My Free Scaling Call</span> <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+      <small>On the call, we'll go through your brand the same way: what's wrong, what to change, and what it could do.</small>
+    </div>
+  </div>
+</section>
+
+<!-- 08 IN THEIR WORDS -->
+<section class="dark" id="reviews">
+  <div class="wrap wide">
+    <div class="sec-head">
+      <span class="eyebrow">In their words</span>
+      <h2>Founders, in their own words</h2>
+      <p>What the people we work with say about the team.</p>
+    </div>
+    <div class="wk-qs">
+      <figure class="wk-q"><blockquote><b>Hitting record revenue every month is becoming routine for us!</b> Thank you, Team Brandslane, for all your hard work and dedication.</blockquote><figcaption><b>Parth &amp; Riddhi</b>Founders, GlamZei</figcaption></figure>
+      <figure class="wk-q"><blockquote><b>Brandslane has achieved target before time.</b> I still remember that sheet which shows much less revenue by June. Kudos. This is really great teamwork among Pokonut and Brandslane. You and team BL has proved you are our extended arms.</blockquote><figcaption><b>Suchint</b>Founder, Pokonut</figcaption></figure>
+      <figure class="wk-q"><blockquote><b>Last 10 days have been madness.</b> Never operated at this scale and we have lot order backlogs. For next week can we lower the budget.</blockquote><figcaption><b>Vineeth Samdaria</b>Founder, Gehna India</figcaption></figure>
+      <figure class="wk-q"><blockquote><b>First month with so many hurdles, still the team pulled up such an amazing result.</b> Was amazed with the type of creative testing and new targeting ideas that team is.</blockquote><figcaption><b>Jash</b>Founder, Jynara</figcaption></figure>
+      <figure class="wk-q"><blockquote><b>Your editors and media buyers are fire.</b> Love the team. And it's very difficult to bring such a team together.</blockquote><figcaption><b>Vivaksh</b>Neesh Perfume</figcaption></figure>
+    </div>
+    <div class="cta-row">
+      <a href="book-a-call.html" class="btn cta"><span class="cta-label">Book My Free Scaling Call</span> <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 08b AD CREATIVES -->
+<section id="work">
+  <div class="wrap wide">
+    <div class="sec-head">
+      <span class="eyebrow">Creatives</span>
+      <h2>What our ads look like</h2>
+      <p>AI characters, festive sales, product films, brand films, interviews and more.</p>
+    </div>
+    <div class="wk-mix">
+      <div class="wk-col">
+        <video muted loop playsinline preload="none" poster="Content/work/ai-character-film-01.jpg" data-src="Content/work/ai-character-film-01-loop.mp4" width="432" height="768" aria-label="AI character film"></video>
+        <img src="Content/work/static-stripes.jpg" alt="Bold type ad for a client brand" loading="lazy" width="640" height="800">
+        <video muted loop playsinline preload="none" poster="Content/work/street-interview-01.jpg" data-src="Content/work/street-interview-01-loop.mp4" width="432" height="768" aria-label="Street interview"></video>
+        <video muted loop playsinline preload="none" poster="Content/work/product-film-01.jpg" data-src="Content/work/product-film-01-loop.mp4" width="432" height="768" aria-label="Product film"></video>
+      </div>
+      <div class="wk-col">
+        <video muted loop playsinline preload="none" poster="Content/work/festive-sale-ad-01.jpg" data-src="Content/work/festive-sale-ad-01-loop.mp4" width="432" height="768" aria-label="Festive sale ad"></video>
+        <video muted loop playsinline preload="none" poster="Content/work/brand-film-01.jpg" data-src="Content/work/brand-film-01-loop.mp4" width="432" height="768" aria-label="Brand film"></video>
+        <img src="Content/work/static-notes.jpg" alt="Ingredient callout ad for a client brand" loading="lazy" width="640" height="800">
+        <video muted loop playsinline preload="none" poster="Content/work/skit-ad-01.jpg" data-src="Content/work/skit-ad-01-loop.mp4" width="432" height="768" aria-label="Skit ad"></video>
+      </div>
+      <div class="wk-col">
+        <img src="Content/work/static-scene.jpg" alt="Product in a scene ad for a client brand" loading="lazy" width="640" height="800">
+        <video muted loop playsinline preload="none" poster="Content/work/ai-product-film-04.jpg" data-src="Content/work/ai-product-film-04-loop.mp4" width="432" height="768" aria-label="AI product film"></video>
+        <video muted loop playsinline preload="none" poster="Content/work/founder-video-02.jpg" data-src="Content/work/founder-video-02-loop.mp4" width="432" height="768" aria-label="Founder video"></video>
+        <video muted loop playsinline preload="none" poster="Content/work/trend-reel-02.jpg" data-src="Content/work/trend-reel-02-loop.mp4" width="432" height="768" aria-label="Trend reel"></video>
+      </div>
+      <div class="wk-col">
+        <video muted loop playsinline preload="none" poster="Content/work/doctor-led-ad-01.jpg" data-src="Content/work/doctor-led-ad-01-loop.mp4" width="432" height="768" aria-label="Doctor led ad"></video>
+        <video muted loop playsinline preload="none" poster="Content/work/ai-fashion-film-02.jpg" data-src="Content/work/ai-fashion-film-02-loop.mp4" width="432" height="768" aria-label="AI fashion film"></video>
+        <video muted loop playsinline preload="none" poster="Content/work/process-reel-01.jpg" data-src="Content/work/process-reel-01-loop.mp4" width="432" height="768" aria-label="Process reel"></video>
+        <img src="Content/work/static-weather.jpg" alt="Weather-app style ad for a client brand" loading="lazy" width="640" height="800">
+      </div>
+      <div class="wk-col">
+        <video muted loop playsinline preload="none" poster="Content/work/ai-product-film-06.jpg" data-src="Content/work/ai-product-film-06-loop.mp4" width="432" height="768" aria-label="AI product film"></video>
+        <img src="Content/work/static-fit-facts.jpg" alt="Label-style facts ad for a client brand" loading="lazy" width="640" height="800">
+        <video muted loop playsinline preload="none" poster="Content/work/product-film-05.jpg" data-src="Content/work/product-film-05-loop.mp4" width="432" height="768" aria-label="Product film"></video>
+        <video muted loop playsinline preload="none" poster="Content/work/ugc-ad-05.jpg" data-src="Content/work/ugc-ad-05-loop.mp4" width="432" height="768" aria-label="UGC ad"></video>
+      </div>
+      <div class="wk-col">
+        <video muted loop playsinline preload="none" poster="Content/work/stop-motion-ad-01.jpg" data-src="Content/work/stop-motion-ad-01-loop.mp4" width="432" height="768" aria-label="Stop motion ad"></video>
+        <video muted loop playsinline preload="none" poster="Content/work/asmr-ad-01.jpg" data-src="Content/work/asmr-ad-01-loop.mp4" width="432" height="768" aria-label="ASMR ad"></video>
+        <img src="Content/work/static-relaunch.jpg" alt="Relaunch ad for a client brand" loading="lazy" width="640" height="800">
+        <video muted loop playsinline preload="none" poster="Content/work/ai-character-film-02.jpg" data-src="Content/work/ai-character-film-02-loop.mp4" width="432" height="768" aria-label="AI character film"></video>
+      </div>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-line" href="https://hello.brandslane.co/portfolio/creatives/" target="_blank" rel="noopener">See more of our creatives</a>
+    </div>
+  </div>
+</section>
+
+<!-- 09 FIRST 90 DAYS -->
+<section class="soft" id="setup">
+  <div class="wrap wide">
+    <div class="sec-head">
+      <span class="eyebrow">How it works</span>
+      <h2>How <span class="hl">your first 90 days</span> work</h2>
+      <p>We set up the systems first. Then we test, improve and scale on top of them.</p>
+    </div>
+    <div class="tl" id="tl">
+      <div class="tl-line" aria-hidden="true"><span class="tl-fill"></span></div>
+      <ol class="tl-steps">
+        <li class="tl-step"><button type="button" class="tl-dot" aria-label="Step 1: Scaling call, audit and strategy">1</button><span class="tl-when">Weeks 1–3</span><h3>Scaling call, audit and strategy</h3><p>We start with your numbers and your goal, then audit the ad account and write the plan.</p><ul><li>45-minute scaling call</li><li>Ad account audit</li><li>Strategy document and sales tracker</li></ul></li>
+        <li class="tl-step"><button type="button" class="tl-dot" aria-label="Step 2: Creative systems for scale">2</button><span class="tl-when">Weeks 1–4</span><h3>Creative systems for scale</h3><p>We build the bank your ads will come from.</p><ul><li>Mood board and creative brief</li><li>Hook and angle sheet</li><li>Video, static and AI ads</li></ul></li>
+        <li class="tl-step"><button type="button" class="tl-dot" aria-label="Step 3: CRO, AEO/GEO and AI search">3</button><span class="tl-when">Weeks 3–8</span><h3>CRO, AEO/GEO and AI search</h3><p>We fix what stops visitors from buying, and make the store easy for AI search to read.</p><ul><li>Product and landing pages</li><li>Conversion fixes (CRO and UX)</li><li>AEO and GEO for AI search</li></ul></li>
+        <li class="tl-step"><button type="button" class="tl-dot" aria-label="Step 4: Strategy support">4</button><span class="tl-when">Weeks 4–12</span><h3>Strategy support</h3><p>You get people to think the business through with, beyond the ad account.</p><ul><li>Offers and seasonal plans</li><li>WhatsApp and email</li><li>AI tools for your brand</li></ul></li>
+        <li class="tl-step"><button type="button" class="tl-dot" aria-label="Step 5: Test and improve, in a loop">5</button><span class="tl-when">Weeks 4–12</span><h3>Test and improve, in a loop</h3><p>Ads run, we read the results, and the next batch is built from them. Then again.</p><ul><li>Several versions of each idea</li><li>Media buyer and strategist review together</li><li>Winners shape the next batch</li></ul></li>
+        <li class="tl-step"><button type="button" class="tl-dot" aria-label="Step 6: Reviews and scaling">6</button><span class="tl-when">Every month</span><h3>Reviews and scaling</h3><p>We agree what worked, put more budget behind it, and set the next goal.</p><ul><li>Written update every week</li><li>Review call every month</li><li>Plan for the next 90 days</li></ul></li>
+      </ol>
+    </div>
+    <div class="cta-row">
+      <a href="book-a-call.html" class="btn cta"><span class="cta-label">Book My Free Scaling Call</span> <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 11 WHY PICK US -->
+<section id="compare">
+  <div class="wrap" style="max-width:1000px">
+    <div class="sec-head">
+      <span class="eyebrow">Your options</span>
+      <h2>Why founders bring everything to one team: Brandslane</h2>
+      <p>Your ads, creatives, website and AI work pull in one direction, because the same team runs them.</p>
+    </div>
+    <div class="cmp-wrap">
+      <table class="cmp">
+        <colgroup><col class="c0"><col class="c1"><col><col></colgroup>
+        <thead><tr><th scope="col"><span class="vh">What you get</span></th><th scope="col" class="us"><span class="cmp-bl"><img src="Content/brand/brandslane-logo.png" alt="" width="331" height="331">Brandslane</span></th><th scope="col">Typical agency</th><th scope="col">Separate freelancers</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Paid ads on Meta and Google</th><td class="us"><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td><td><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td><td><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td></tr>
+          <tr><th scope="row">Performance creatives<small>Videos, statics and new batches every month</small></th><td class="us"><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td><td><span class="s">Sometimes</span></td><td><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td></tr>
+          <tr><th scope="row">Website, landing pages and CRO</th><td class="us"><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td><td><span class="n"><svg width="15" height="15" aria-hidden="true"><use href="#i-cross"/></svg></span><span class="vh">No</span></td><td><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td></tr>
+          <tr><th scope="row">WhatsApp and email retention</th><td class="us"><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td><td><span class="n"><svg width="15" height="15" aria-hidden="true"><use href="#i-cross"/></svg></span><span class="vh">No</span></td><td><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td></tr>
+          <tr><th scope="row">Offers, seasonal plans and growth advice</th><td class="us"><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td><td><span class="n"><svg width="15" height="15" aria-hidden="true"><use href="#i-cross"/></svg></span><span class="vh">No</span></td><td><span class="n"><svg width="15" height="15" aria-hidden="true"><use href="#i-cross"/></svg></span><span class="vh">No</span></td></tr>
+          <tr><th scope="row">AI ad films and product content<small>More creatives, without a shoot every time</small></th><td class="us"><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td><td><span class="s">Sometimes</span></td><td><span class="n"><svg width="15" height="15" aria-hidden="true"><use href="#i-cross"/></svg></span><span class="vh">No</span></td></tr>
+          <tr><th scope="row">AI search visibility (AEO and GEO)<small>So tools like ChatGPT and Gemini can find your brand</small></th><td class="us"><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td><td><span class="n"><svg width="15" height="15" aria-hidden="true"><use href="#i-cross"/></svg></span><span class="vh">No</span></td><td><span class="n"><svg width="15" height="15" aria-hidden="true"><use href="#i-cross"/></svg></span><span class="vh">No</span></td></tr>
+          <tr><th scope="row">AI developments<small>Tools and automations built for your brand</small></th><td class="us"><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td><td><span class="n"><svg width="15" height="15" aria-hidden="true"><use href="#i-cross"/></svg></span><span class="vh">No</span></td><td><span class="n"><svg width="15" height="15" aria-hidden="true"><use href="#i-cross"/></svg></span><span class="vh">No</span></td></tr>
+          <tr><th scope="row">One account manager across all of it</th><td class="us"><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td><td><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td><td><span class="n"><svg width="15" height="15" aria-hidden="true"><use href="#i-cross"/></svg></span><span class="vh">No</span></td></tr>
+          <tr><th scope="row">Written update every week</th><td class="us"><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td><td><span class="s">Sometimes</span></td><td><span class="n"><svg width="15" height="15" aria-hidden="true"><use href="#i-cross"/></svg></span><span class="vh">No</span></td></tr>
+          <tr><th scope="row">Senior people step in when results dip</th><td class="us"><span class="y"><svg width="15" height="15" aria-hidden="true"><use href="#i-check"/></svg></span><span class="vh">Yes</span></td><td><span class="n"><svg width="15" height="15" aria-hidden="true"><use href="#i-cross"/></svg></span><span class="vh">No</span></td><td><span class="n"><svg width="15" height="15" aria-hidden="true"><use href="#i-cross"/></svg></span><span class="vh">No</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 12 INSTEAD OF A GUARANTEE -->
+<section id="guarantee">
+  <div class="wrap wide">
+    <div class="sec-head">
+      <span class="eyebrow">No guarantee</span>
+      <h2>No ROAS guarantee. Here's what we commit to.</h2>
+    </div>
+    <div class="guar">
+      <div class="g-card">
+        <h3>You can hold us to these from the first week.</h3>
+        <div class="cm-grid">
+          <div class="cm"><b>A straight update every week</b><p>Where you stand against the goal, how the last 7 days went, and what we do in the next 7. Written for a founder, without jargon.</p></div>
+          <div class="cm"><b>A name and a date on everything</b><p>After every call you get the notes in Slack. Each point says who is doing it and by when.</p></div>
+          <div class="cm"><b>Senior people when it dips</b><p>We review every account every week. If yours slips, our operations head takes it up, and a co-founder gets on a call with you if needed.</p></div>
+        </div>
+      </div>
+      <div class="area">
+        <h3>Why we don't promise a ROAS</h3>
+        <p>ROAS also depends on your product, your margins, your stock and your site. We don't control all of that, so a fixed number would be a sales line.</p>
+        <p>We do control the work: how many ideas get tested, how fast we act on the results, and how clearly you can see it.</p>
+      </div>
+    </div>
+    <div class="cta-row">
+      <a href="book-a-call.html" class="btn cta">See if we're a fit <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 13 FAQ -->
+<section class="soft" id="faq">
+  <div class="wrap wide faq2">
+    <div class="faq2-side">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions founders ask us</h2>
+      <a href="book-a-call.html" class="btn cta"><span class="cta-label">Book My Free Scaling Call</span> <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="faq2-list">
+      <details><summary>How much do you charge?</summary><p>It depends on two things: how much you spend on ads and how many creatives you need each month. Tell us both on the call and we'll work out a number for your brand.</p></details>
+      <details><summary>How soon will revenue move?</summary><p>Setup takes the first three weeks. After that it depends on your starting point. The brands on this page took between a few weeks and 11 months to get to the numbers you see. Plan for 3 to 6 months, not 3 to 6 days.</p></details>
+      <details><summary>Do I have to take every service?</summary><p>No. Most brands start with ads and creatives together, because each one needs the other. WhatsApp, email and store work get added when they'll make a difference.</p></details>
+      <details><summary>What AI work do you do?</summary><p>Three things. AI ad films and product content, so you get more creatives without a shoot every time. AI search work (AEO and GEO), so tools like ChatGPT and Gemini can find and understand your brand. And AI developments: tools and automations built around how your brand works.</p></details>
+      <details><summary>I already have an editor or creators. Can we keep them?</summary><p>Yes. They know your brand, so keep them. We plan the angles, make our own batches and tell your team what the ad account needs next.</p></details>
+      <details><summary>Have you worked with brands in my category?</summary><p>Probably. We've worked with 300+ brands across 15+ niches: fashion, jewellery, fragrance, personal care, kids, food, home décor and more. Ask us on the call and we'll show you the closest ones.</p></details>
+      <details><summary>What will you need from me?</summary><p>Access to your ad accounts and store, your product photos and videos, and one person who can make decisions. The better the brief at kickoff, the better the first batch of ads.</p></details>
+      <details><summary>What happens on the call?</summary><p>It's 45 minutes. We look at your numbers, find what is holding revenue back and tell you what we'd do first. If we're not the right team for you, we'll say so.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 14 WHO IT'S FOR -->
+<section id="who">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Is this you?</span>
+      <h2>Who this is for, and who it isn't</h2>
+      <p>Two minutes here can save us both a call.</p>
+    </div>
+    <div class="who">
+      <div class="who-col yes">
+        <h3>This is for you if</h3>
+        <ul>
+          <li><svg class="mk" width="17" height="17" aria-hidden="true"><use href="#i-check"/></svg><span><b>Your brand does ₹15 lakhs a month or more</b> and you want to add the next ₹1 Cr.</span></li>
+          <li><svg class="mk" width="17" height="17" aria-hidden="true"><use href="#i-check"/></svg><span><b>You sell your own product online</b> and customers already like it.</span></li>
+          <li><svg class="mk" width="17" height="17" aria-hidden="true"><use href="#i-check"/></svg><span><b>Growth has slowed</b> and you can't see what will move it.</span></li>
+          <li><svg class="mk" width="17" height="17" aria-hidden="true"><use href="#i-check"/></svg><span><b>You'll invest in creatives,</b> because new ads are what keep an account growing.</span></li>
+          <li><svg class="mk" width="17" height="17" aria-hidden="true"><use href="#i-check"/></svg><span><b>You want one team</b> to lead the advertising with you.</span></li>
+        </ul>
+      </div>
+      <div class="who-col no">
+        <h3>It isn't for you if</h3>
+        <ul>
+          <li><svg class="mk" width="17" height="17" aria-hidden="true"><use href="#i-cross"/></svg><span>Your brand does under ₹15 lakhs a month. Your call will be cancelled.</span></li>
+          <li><svg class="mk" width="17" height="17" aria-hidden="true"><use href="#i-cross"/></svg><span>You want bigger sales from the same few ads. Without fresh creatives, we can't scale you.</span></li>
+          <li><svg class="mk" width="17" height="17" aria-hidden="true"><use href="#i-cross"/></svg><span>You need a fixed ROAS in writing before we start.</span></li>
+          <li><svg class="mk" width="17" height="17" aria-hidden="true"><use href="#i-cross"/></svg><span>You want someone to press buttons. We'll have opinions about your offers, your store and your plan.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 16 FINAL CTA + FOOTER -->
+<section class="dark final">
+  <div class="wrap">
+    <h2>The next ₹1 Cr a month won't come from <span class="hl">the same few ads</span>.</h2>
+    <a href="book-a-call.html" class="btn cta"><span class="cta-label">Book My Free Scaling Call</span> <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+    <footer class="foot">
+      <img class="logo" src="Content/brand/brandslane-logo.png" alt="Brandslane" loading="lazy">
+      <p>Brandslane Media LLP · <a href="privacy-policy.html">Privacy policy</a> · <a href="terms-and-conditions.html">Terms</a></p>
+      <p>India: C-25, First Floor, Sector 8, Gautam Buddha Nagar, UP 201301<br>UAE: Building A1, Dubai Digital Park, Dubai Silicon Oasis, Dubai</p>
+      <p>This site is not a part of the Facebook website or Meta Platforms, Inc., and is not endorsed by Facebook in any way. FACEBOOK is a trademark of Meta Platforms, Inc. Results shown are from brands we have worked with. Your results will depend on your product, margins, stock and market.</p>
+      <p>© 2026 Brandslane Media LLP</p>
+    </footer>
+  </div>
+</section>
+
+</main>
+
+<div class="sticky" id="sticky"><span>DTC brands doing ₹15L+ a month</span><a href="book-a-call.html" class="btn cta"><span class="cta-label">Book My Free Scaling Call</span></a></div>
+<div class="lb" id="lb" role="dialog" aria-label="Full size view"></div>
+<script>
+(function(){
+  // ===== The one call-to-action label. Change it here and every button on the page follows. =====
+  var CTA_LABEL = 'Book My Free Scaling Call';
+  document.querySelectorAll('.cta-label').forEach(function(el){ el.textContent = CTA_LABEL; });
+
+  // ===== Tracking: Brandslane's own Meta Pixel and Microsoft Clarity, same IDs as hello.brandslane.co =====
+  // This page fires PageView only. Skipped on local previews (file:, localhost, 127.x) and with ?preview=1 on the URL,
+  // so test visits never reach Meta or Clarity. blTrack() is always there and does nothing when tracking is skipped.
+  var CONFIG = { PIXEL_ID: '972598659845311', CLARITY_ID: 'zgjtaookit' };
+  var h = location.hostname;
+  var SKIP = location.protocol === 'file:' || h === 'localhost' || h === '0.0.0.0' || h === '[::1]' || /^127\./.test(h) || /[?&]preview=/.test(location.search);
+  if (SKIP) { window.fbq = function(){}; window.fbq.queue = []; window._fbq = window.fbq; }
+  else {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', CONFIG.PIXEL_ID);
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", CONFIG.CLARITY_ID);
+  }
+  // Fires a pixel event with a unique eventID, the same helper as the hello site.
+  window.blTrack = function(name, params){
+    var id; try { id = crypto.randomUUID(); } catch(_) { id = 'e' + Date.now() + '-' + Math.random().toString(16).slice(2); }
+    fbq('track', name, params || {}, { eventID: id });
+    return id;
+  };
+  blTrack('PageView');
+  // Every CTA goes to the booking page. The page's query string (UTMs from the ad) rides along to the booking page,
+  // which passes it on to Calendly. No click event here: this page fires PageView only.
+  document.querySelectorAll('a[href^="book-a-call.html"]').forEach(function(a){
+    if (location.search && a.getAttribute('href').indexOf('?') === -1) a.setAttribute('href', a.getAttribute('href') + location.search);
+  });
+
+  // ===== What we set up + first 90 days: the active step moves from 1 to 6 and loops =====
+  // Runs under Reduce Motion too (only the easing is dropped there): the moving step is the point of the section.
+  var tl = document.getElementById('tl');
+  if (tl) {
+    var tsteps = [].slice.call(tl.querySelectorAll('.tl-step')), ti = 0, paused = false, visible = true;
+    var tset = function(i){
+      ti = i;
+      tsteps.forEach(function(st, k){ st.classList.toggle('on', k === i); st.classList.toggle('done', k < i); });
+      tl.style.setProperty('--p', (tsteps.length > 1 ? i / (tsteps.length - 1) * 100 : 0) + '%');
+    };
+    tset(0);
+    setInterval(function(){ if (!paused && visible) tset((ti + 1) % tsteps.length); }, 2500);
+    tl.addEventListener('mouseenter', function(){ paused = true; });
+    tl.addEventListener('mouseleave', function(){ paused = false; });
+    tl.addEventListener('focusin', function(){ paused = true; });
+    tl.addEventListener('focusout', function(){ paused = false; });
+    tsteps.forEach(function(st, k){ st.addEventListener('click', function(){ tset(k); }); });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function(en){
+        var was = visible; visible = en[0].isIntersecting;
+        if (visible && !was) tset(0);   // start from step 1 each time the section comes into view
+      }, { threshold: .25 }).observe(tl);
+    }
+  }
+
+  // ===== Sticky mobile CTA: after the hero, hidden once the closing CTA is on screen =====
+  var sticky = document.getElementById('sticky'), heroGone = false, endOn = false;
+  function upd(){ sticky.classList.toggle('show', heroGone && !endOn); }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function(en){ heroGone = !en[0].isIntersecting; upd(); }).observe(document.querySelector('.hero'));
+    new IntersectionObserver(function(en){ endOn = en[0].isIntersecting; upd(); }, { threshold: .1 }).observe(document.querySelector('.final'));
+  }
+
+  // ===== Ad creatives: each clip loads when it nears the screen and pauses when it leaves =====
+  // Autoplays under Reduce Motion too (muted, small loops).
+  var clips = [].slice.call(document.querySelectorAll('.wk-mix video, .band video'));
+  function playClip(v){ if (!v.src) v.src = v.dataset.src; v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function(){}); }
+  if ('IntersectionObserver' in window) {
+    var cio = new IntersectionObserver(function(en){
+      en.forEach(function(x){ if (x.isIntersecting) playClip(x.target); else if (x.target.src) x.target.pause(); });
+    }, { rootMargin: '120px 60px' });
+    clips.forEach(function(v){ cio.observe(v); });
+  } else clips.forEach(playClip);
+
+  // ===== Lightbox (screenshots); data-zoom can hold two images separated by | =====
+  var lb = document.getElementById('lb');
+  function closeLb(){ lb.classList.remove('on', 'multi'); lb.innerHTML = ''; }
+  lb.addEventListener('click', closeLb);
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeLb(); });
+  document.querySelectorAll('[data-zoom]').forEach(function(el){
+    function open(e){
+      e.preventDefault();
+      var srcs = el.dataset.zoom.split('|');
+      lb.innerHTML = '<span class="lb-x" aria-hidden="true">&times;</span>' + srcs.map(function(src){ return '<img alt="" src="' + src + '">'; }).join('');
+      lb.classList.toggle('multi', srcs.length > 1);
+      lb.classList.add('on');
+    }
+    el.addEventListener('click', open);
+    el.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') open(e); });
+  });
+})();
+</script>
+</body>
+</html>
+

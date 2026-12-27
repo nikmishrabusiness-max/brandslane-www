@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>You're booked · Brandslane</title>
+<meta name="description" content="Your discovery call with Brandslane is confirmed.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="Content/brand/brandslane-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<!-- Tracking: Brandslane Meta Pixel + Microsoft Clarity. Off on local files, local previews and any URL with ?preview=1. -->
+<script>
+(function(h){
+  window.blTrack = function(){};
+  if (location.protocol === 'file:' || h === 'localhost' || h === '0.0.0.0' || h === '[::1]' || /^127\./.test(h) || /[?&]preview=/.test(location.search)) return;
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '972598659845311');
+  // Every event carries its own eventID, as on hello.brandslane.co
+  window.blTrack = function(name, params){
+    var id; try { id = crypto.randomUUID(); } catch (_) { id = 'e' + Date.now() + '-' + Math.random().toString(16).slice(2); }
+    fbq('track', name, params || {}, { eventID: id });
+    return id;
+  };
+  blTrack('PageView');
+  // Schedule = a call was booked. Once per browser session, so a refresh never counts a second booking.
+  var seen = false;
+  try { seen = sessionStorage.getItem('bl_schedule_fired') === '1'; } catch (_) {}
+  if (!seen) {
+    blTrack('Schedule');
+    try { sessionStorage.setItem('bl_schedule_fired', '1'); } catch (_) {}
+  }
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "zgjtaookit");
+})(location.hostname);
+</script>
+<style>
+/* Brandslane booking pages. Edit this file directly. */
+:root{
+  --orange:#e5482a; --orange-deep:#cf3d21; --orange-ink:#b8341a; --orange-wash:#f6f7f9; --orange-line:#e5e7eb;
+  --ink:#14171c; --text:#3a404a; --muted:#646b77; --quiet:#8a909a; --line:#e5e7eb; --soft:#f6f7f9; --white:#ffffff;
+  --green:#15803d; --green-wash:#e9f7ef; --red:#b42318;
+  --display:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  --body:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--soft) linear-gradient(180deg,var(--orange-wash) 0,var(--soft) 520px) no-repeat;color:var(--text);font:400 17px/1.6 var(--body);font-variant-numeric:tabular-nums;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);color:var(--ink);margin:0;letter-spacing:-.015em;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1140px;margin:0 auto;padding-inline:20px}
+
+/* buttons (from the sales page) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--orange);color:#fff;text-decoration:none;font:700 17px/1 var(--body);padding:18px 30px;border-radius:10px;transition:transform .15s,background .15s;border:0;cursor:pointer}
+.btn:hover{background:var(--orange-deep);}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn svg{flex:none}
+.btn-sm{font-size:14.5px;padding:11px 18px;box-shadow:none}
+
+/* header: centred logo only (funnel page: nothing competes with the booking) */
+.nav{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:center;height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:38px;width:auto}
+.brand span{font:700 18px/1 var(--display);color:var(--ink);letter-spacing:-.02em}
+.brand:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:6px}
+
+.eyebrow{display:inline-block;font:600 13.5px/1.3 var(--body);color:var(--muted)}
+
+/* thank-you page */
+.ty{flex:1;width:100%;max-width:880px;margin:0 auto;padding:46px 20px 64px;text-align:center}
+.ty-tick{width:64px;height:64px;border-radius:50%;background:var(--green-wash);color:var(--green);display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+.ty h1{font-size:clamp(34px,4.4vw,54px);line-height:1.08;font-weight:700;letter-spacing:-.034em;margin-top:10px}
+.ty .sub{margin:14px auto 0;max-width:620px;font-size:18px;color:var(--muted)}
+.vframe{position:relative;aspect-ratio:16/9;margin:34px auto 0;border-radius:18px;overflow:hidden;background:#14171c;box-shadow:0 26px 70px rgba(12,14,19,.18);border:1.5px solid #2a2f37}
+.vframe iframe,.vframe video{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#000}
+.vph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#c6cbd3;font:500 16px/1.4 var(--body);padding:20px;background:radial-gradient(circle at 50% 40%,#2a2f37 0,#14171c 70%)}
+.vph .pl{width:74px;height:74px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;}
+.prep{margin:40px auto 0;max-width:720px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:28px 32px;text-align:left;box-shadow:0 1px 2px rgba(20,23,28,.06),0 8px 24px rgba(20,23,28,.06)}
+.prep h2{font:700 22px/1.25 var(--display);letter-spacing:-.02em}
+.prep ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px}
+.prep li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px;color:var(--ink);line-height:1.45}
+.prep li svg{flex:none;color:var(--green);margin-top:2px}
+.inbox{margin:22px auto 0;max-width:620px;font-size:15px;color:var(--muted)}
+
+/* footer */
+.foot{background:#fff;border-top:1px solid var(--line);padding:22px 20px calc(22px + env(safe-area-inset-bottom,0px));text-align:center;font-size:13px;line-height:1.55;color:var(--quiet)}
+.foot p{max-width:860px;margin:0 auto}
+.foot p + p{margin-top:6px}
+.foot a{color:var(--muted)}
+.foot a:hover{color:var(--ink)}
+
+@media (max-width:680px){
+  body{font-size:16px;background-image:linear-gradient(180deg,var(--orange-wash) 0,var(--soft) 360px)}
+  .wrap{padding-inline:16px}
+  .nav .wrap{height:58px}
+  .brand img{height:32px}
+  .brand span{font-size:16px}
+  .eyebrow{font-size:12.5px}
+  .ty{padding:28px 16px 44px}
+  .ty .sub{font-size:16px}
+  .vframe{margin-top:24px;border-radius:14px}
+  .prep{margin-top:28px;padding:22px 20px}
+  .prep li{font-size:15.5px}
+}
+/* reduced motion: drop decorative transitions only */
+@media (prefers-reduced-motion:reduce){
+  .btn{transition:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand" aria-label="Brandslane home"><img src="Content/brand/brandslane-logo.png" alt="" width="38" height="38"><span>Brandslane</span></a>
+  </div>
+</header>
+
+<main class="ty">
+  <div class="ty-tick"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div>
+  <span class="eyebrow">Booking confirmed</span>
+  <h1>You're all set. We'll talk soon.</h1>
+  <p class="sub">Your call is confirmed. Watch this short video to know exactly what to expect next and how to make the most of our time together.</p>
+
+  <div class="vframe">
+    <!-- 56 MB file, so it plays from hello.brandslane.co instead of being copied here -->
+    <video src="https://hello.brandslane.co/Content/videos/thankyou-video.mp4" poster="Content/thankyou/thankyou-video-poster.jpg" controls playsinline preload="none"></video>
+  </div>
+
+  <section class="prep" aria-labelledby="prepTitle">
+    <h2 id="prepTitle">Before the call</h2>
+    <ul>
+      <li><svg width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg><span>Keep your Meta ad account and Shopify handy, so we can look at them together.</span></li>
+      <li><svg width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg><span>Have your last 3 months of numbers ready: revenue, orders and ad spend.</span></li>
+      <li><svg width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg><span>Note your top 2–3 products, and the one you'd most like to scale.</span></li>
+    </ul>
+  </section>
+
+  <p class="inbox">The Calendly confirmation and calendar invite are in your inbox. To move the time, use the link in that email.</p>
+</main>
+
+<footer class="foot">
+  <p>Brandslane Media LLP, C-25, First Floor, Sector 8, Gautam Buddha Nagar, UP 201301 · <a href="privacy-policy.html">Privacy policy</a> · <a href="terms-and-conditions.html">Terms</a> · <a href="refund-policy.html">Refund policy</a></p>
+  <p>This site is not a part of the Facebook website or Meta Platforms, Inc., and is not endorsed by Facebook in any way. FACEBOOK is a trademark of Meta Platforms, Inc.</p>
+  <p>© 2026 Brandslane</p>
+</footer>
+</body>
+</html>

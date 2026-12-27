@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Book your free Scaling Call · Brandslane</title>
+<meta name="description" content="Book a free 45-minute Business Scaling Call with Brandslane for your DTC brand.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="Content/brand/brandslane-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<!-- Tracking: Brandslane Meta Pixel + Microsoft Clarity. Off on local files, local previews and any URL with ?preview=1. -->
+<script>
+(function(h){
+  window.blTrack = function(){};
+  if (location.protocol === 'file:' || h === 'localhost' || h === '0.0.0.0' || h === '[::1]' || /^127\./.test(h) || /[?&]preview=/.test(location.search)) return;
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '972598659845311');
+  // Every event carries its own eventID, as on hello.brandslane.co
+  window.blTrack = function(name, params){
+    var id; try { id = crypto.randomUUID(); } catch (_) { id = 'e' + Date.now() + '-' + Math.random().toString(16).slice(2); }
+    fbq('track', name, params || {}, { eventID: id });
+    return id;
+  };
+  blTrack('PageView');
+  blTrack('Lead');
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "zgjtaookit");
+})(location.hostname);
+</script>
+<style>
+/* Brandslane booking pages. Edit this file directly. */
+:root{
+  --orange:#e5482a; --orange-deep:#cf3d21; --orange-ink:#b8341a; --orange-wash:#f6f7f9; --orange-line:#e5e7eb;
+  --ink:#14171c; --text:#3a404a; --muted:#646b77; --quiet:#8a909a; --line:#e5e7eb; --soft:#f6f7f9; --white:#ffffff;
+  --green:#15803d; --green-wash:#e9f7ef; --red:#b42318;
+  --display:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  --body:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--soft) linear-gradient(180deg,var(--orange-wash) 0,var(--soft) 520px) no-repeat;color:var(--text);font:400 17px/1.6 var(--body);font-variant-numeric:tabular-nums;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);color:var(--ink);margin:0;letter-spacing:-.015em;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1140px;margin:0 auto;padding-inline:20px}
+
+/* buttons (from the sales page) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--orange);color:#fff;text-decoration:none;font:700 17px/1 var(--body);padding:18px 30px;border-radius:10px;transition:transform .15s,background .15s;border:0;cursor:pointer}
+.btn:hover{background:var(--orange-deep);}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn svg{flex:none}
+.btn-sm{font-size:14.5px;padding:11px 18px;box-shadow:none}
+
+/* header: centred logo only (funnel page: nothing competes with the booking) */
+.nav{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:center;height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:38px;width:auto}
+.brand span{font:700 18px/1 var(--display);color:var(--ink);letter-spacing:-.02em}
+.brand:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:6px}
+
+/* page head */
+.book{flex:1;width:100%;max-width:760px;margin:0 auto;padding:44px 20px 64px}
+.book.wide{max-width:1180px}
+/* the head breaks out of the 760px form column so line 2 of the headline fits on one line */
+.book-head{text-align:center;width:min(1240px,calc(100vw - 40px));margin:0 0 26px;position:relative;left:50%;transform:translateX(-50%)}
+.eyebrow{display:inline-block;font:600 13.5px/1.3 var(--body);color:var(--muted)}
+.book-head h1{margin-top:12px;font-size:clamp(30px,3.7vw,50px);line-height:1.14;font-weight:700;letter-spacing:-.032em;text-wrap:initial}
+.book-head h1 .l1{display:block;font-size:clamp(26px,3vw,38px)}
+.book-head h1 .l2{display:block;white-space:nowrap}
+.book-head h1 .hl{color:inherit}
+.book-head .sub{margin:14px auto 0;max-width:640px;font-size:17px;color:var(--muted)}
+.reassure{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px}
+.reassure li{display:inline-flex;align-items:center;gap:7px;font:600 14.5px/1.3 var(--body);color:var(--ink)}
+.reassure svg{color:var(--green);flex:none}
+.disclaimer{width:min(1000px,calc(100vw - 40px));position:relative;left:50%;transform:translateX(-50%);margin:0 0 16px;text-align:center;font:600 14px/1.5 var(--body);color:var(--red);letter-spacing:.01em}
+.disclaimer b{font-weight:500}
+
+/* booking card */
+.form-card{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 2px 6px rgba(20,23,28,.05),0 20px 50px rgba(20,23,28,.09);padding:30px 40px 32px}
+@keyframes fqIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.fq-success{display:none;text-align:center;padding:12px 4px 6px}
+.fq-success.show{display:block;animation:fqIn .3s ease}
+.fq-success .tick{width:60px;height:60px;border-radius:50%;background:var(--green-wash);color:var(--green);display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+.fq-success.unq .tick{background:var(--orange-wash);color:var(--muted)}
+.fq-success h3{font-size:23px;margin-bottom:8px}
+.fq-success p{font-size:15.5px;max-width:460px;margin:0 auto}
+.fq-success .btn{margin-top:18px}
+
+/* booking state: the card goes edge to edge so Calendly gets the full width
+   (side-by-side calendar + times needs a ~1,120px frame: the .wide column gives it from ~1,220px screens up) */
+.form-card.is-booking{padding:0;overflow:hidden}
+.bk-state{display:none}
+.bk-state.show{display:block;animation:fqIn .3s ease}
+.bk-head{display:flex;align-items:center;justify-content:center;gap:14px;padding:22px 28px;border-bottom:1px solid var(--line);text-align:left}
+.bk-head img{width:54px;height:54px;border-radius:50%;object-fit:cover;object-position:50% 30%;background:var(--orange-wash);box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--orange-line);flex:none}
+.bk-head h2{font:700 22px/1.25 var(--display);color:var(--ink);letter-spacing:-.02em}
+.bk-head p{font-size:14.5px;line-height:1.45;color:var(--muted);margin-top:3px}
+.bk-warning{font-size:13.5px;font-weight:600;color:var(--red);line-height:1.5;padding:14px 28px 0;text-align:center}
+/* Calendly inline widget. No data-resize / resize:true: its first height reports (26px, then 2px) arrive before
+   Calendly renders and collapse the box. Our own listener applies calendly.page_height only when it is >= 400px. */
+.bk-embed-wrap{position:relative;background:#fff}
+.bk-cal{height:1000px;transition:height .2s ease}
+.bk-cal iframe{display:block;width:100%;height:100%;border:0}
+.bk-loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:14.5px;color:var(--muted);pointer-events:none}
+.bk-embed-wrap.ready .bk-loading{display:none}
+
+/* footer */
+.foot{background:#fff;border-top:1px solid var(--line);padding:22px 20px calc(22px + env(safe-area-inset-bottom,0px));text-align:center;font-size:13px;line-height:1.55;color:var(--quiet)}
+.foot p{max-width:860px;margin:0 auto}
+.foot p + p{margin-top:6px}
+.foot a{color:var(--muted)}
+.foot a:hover{color:var(--ink)}
+
+@media (max-width:680px){
+  body{font-size:16px;background-image:linear-gradient(180deg,var(--orange-wash) 0,var(--soft) 360px)}
+  .wrap{padding-inline:16px}
+  .nav .wrap{height:58px}
+  .brand img{height:32px}
+  .brand span{font-size:16px}
+  .book{padding:22px 16px 44px}
+  .book-head{margin-bottom:18px}
+  .eyebrow{font-size:12.5px}
+  .book-head h1{margin-top:8px;font-size:30px;line-height:1.15}
+  .book-head h1 .l1{font-size:24px}
+  .book-head h1 .l2{white-space:normal}
+  .book-head .sub{margin-top:10px;font-size:15.5px}
+  .reassure{margin-top:12px;gap:6px 14px}
+  .reassure li{font-size:13px;gap:5px}
+  .reassure svg{width:15px;height:15px}
+  .disclaimer{font-size:13px;margin-bottom:12px;width:calc(100vw - 32px)}
+  .form-card{padding:20px 18px 22px}
+  .bk-head{padding:18px 18px;gap:12px}
+  .bk-head img{width:46px;height:46px}
+  .bk-head h2{font-size:19px}
+  .bk-head p{font-size:13.5px}
+  .bk-warning{padding:12px 18px 0}
+}
+/* reduced motion: drop decorative transitions only */
+@media (prefers-reduced-motion:reduce){
+  .btn,.bk-cal{transition:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand" aria-label="Brandslane home"><img src="Content/brand/brandslane-logo.png" alt="" width="38" height="38"><span>Brandslane</span></a>
+  </div>
+</header>
+
+<main class="book wide" id="book">
+  <div class="book-head">
+    <span class="eyebrow">Book your free call</span>
+    <h1><span class="l1">The next <span class="hl">₹1 Cr a month</span> for your DTC brand.</span> <span class="l2">Book your free Scaling Call below</span></h1>
+    <p class="sub">Pick a time that works. No obligation. You'll walk out with at least one growth idea you can use today.</p>
+    <ul class="reassure">
+      <li><svg width="17" height="17" aria-hidden="true"><use href="#i-check"/></svg>Free 45-minute call</li>
+      <li><svg width="17" height="17" aria-hidden="true"><use href="#i-check"/></svg>For DTC brands doing ₹15L+ a month</li>
+    </ul>
+  </div>
+
+  <p class="disclaimer"><b>DISCLAIMER:</b> This is NOT for you if your brand's revenue is under ₹15 lakhs per month. Your call will be cancelled.</p>
+
+  <div class="form-card is-booking" id="fcard">
+    <div class="bk-state show" id="bkState">
+      <div class="bk-head">
+        <img src="Content/brand/brandslane-logo.png" alt="" width="54" height="54">
+        <div>
+          <h2>Pick a time for your call below.</h2>
+          <p>A 45-minute online call with the Brandslane team about your store and ads.</p>
+        </div>
+      </div>
+      <div class="bk-embed-wrap" id="bkWrap"><div class="bk-loading">Loading available times…</div></div>
+    </div>
+
+    <div class="fq-success unq" id="fqNoCal">
+      <div class="tick"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 8v5M12 16.5v.01"/><circle cx="12" cy="12" r="9.5"/></svg></div>
+      <h3>The calendar didn't load here.</h3>
+      <p>Open it on Calendly to pick a time for your call.</p>
+      <a class="btn btn-sm" href="https://calendly.com/brandslane/scaling-discovery-edt" id="calLink" target="_blank" rel="noopener">Open the calendar</a>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <p>Brandslane Media LLP, C-25, First Floor, Sector 8, Gautam Buddha Nagar, UP 201301 · <a href="privacy-policy.html">Privacy policy</a> · <a href="terms-and-conditions.html">Terms</a> · <a href="refund-policy.html">Refund policy</a></p>
+  <p>This site is not a part of the Facebook website or Meta Platforms, Inc., and is not endorsed by Facebook in any way. FACEBOOK is a trademark of Meta Platforms, Inc.</p>
+  <p>© 2026 Brandslane</p>
+</footer>
+
+<script>
+(function(){
+  // ===== Wiring =====
+  // No form: Calendly from the first second. The team cancels bookings under ₹15 lakhs a month.
+  var CONFIG = {
+    PAGE_TAG: 'authority-page',   // sent to Calendly as utm_term when the ad link has none
+    CALENDLY_URL: 'https://calendly.com/brandslane/scaling-discovery-edt',
+    THANK_YOU_URL: 'thank-you.html'
+  };
+
+  // UTMs the visitor arrived with (from the ad → sales page → here) ride along into Calendly
+  function utmParams(){
+    var out = {}, m = location.search.replace(/^\?/, '').split('&');
+    m.forEach(function(kv){
+      var p = kv.split('='), k = decodeURIComponent(p[0] || '');
+      if (/^utm_(source|medium|campaign|content|term)$/.test(k)) out[k] = decodeURIComponent((p[1] || '').replace(/\+/g, ' '));
+    });
+    if (!out.utm_term) out.utm_term = CONFIG.PAGE_TAG;
+    return out;
+  }
+  function buildUrl(extra){
+    // encodeURIComponent, not URLSearchParams: Calendly's widget keeps '+' literally, so spaces must be %20
+    var q = { hide_gdpr_banner: '1' }, u = utmParams(), k;
+    for (k in u) q[k] = u[k];
+    for (k in (extra || {})) q[k] = extra[k];
+    return CONFIG.CALENDLY_URL + (CONFIG.CALENDLY_URL.indexOf('?') === -1 ? '?' : '&') +
+      Object.keys(q).map(function(k){ return k + '=' + encodeURIComponent(q[k] || ''); }).join('&');
+  }
+
+  // ===== Calendly inline embed with our own height handling =====
+  // Never data-resize / resize:true (the first height reports, 26px then 2px, arrive before Calendly renders and
+  // collapse the box). We apply calendly.page_height ourselves, only when >= 400px. When a screen is REPLACED
+  // (phone: date tapped → time list; settled height got smaller, or a time was picked), scroll the box top back
+  // into view so the visitor isn't left halfway down it. Never scroll when the height grows.
+  var calBox = null, calWrap = null, lastSettled = 0, settleT = null, scrollNext = false;
+  function scrollToBox(){
+    if (!calWrap) return;
+    var top = calWrap.getBoundingClientRect().top;
+    if (top < 0 || top > window.innerHeight * 0.5) window.scrollTo({ top: window.pageYOffset + top - 12, behavior: 'smooth' });
+  }
+  function mountCalendly(wrap, url, onFail){
+    calWrap = wrap;
+    calBox = document.createElement('div');
+    calBox.className = 'bk-cal';
+    wrap.appendChild(calBox);
+    var init = function(){
+      if (!window.Calendly) return onFail();
+      window.Calendly.initInlineWidget({ url: url, parentElement: calBox, resize: false });
+      var frame = calBox.querySelector('iframe');
+      if (!frame) return onFail();
+      frame.addEventListener('load', function(){ wrap.classList.add('ready'); });
+    };
+    if (window.Calendly) return init();
+    var s = document.createElement('script');
+    s.src = 'https://assets.calendly.com/assets/external/widget.js';
+    s.async = true; s.onload = init; s.onerror = onFail;
+    document.head.appendChild(s);
+  }
+
+  // Calendly's widget posts its events from https://calendly.com.
+  // On calendly.event_scheduled we send the visitor to thank-you.html, which fires Schedule (not this page).
+  // NOTE: this Calendly event ALSO has its own redirect set, to the main site's /thank-you page, which fires Schedule too.
+  // This page can't stop that. Leaving at once and only firing Schedule once per session here is all it can do.
+  var scheduled = false;
+  window.addEventListener('message', function(e){
+    if (e.origin !== 'https://calendly.com' || !e.data || typeof e.data.event !== 'string') return;
+    var ev = e.data.event;
+    if (ev === 'calendly.page_height' && calBox) {
+      var h = parseInt((e.data.payload && e.data.payload.height) || 0, 10);
+      if (h >= 400) {
+        calBox.style.height = h + 'px';
+        clearTimeout(settleT);
+        settleT = setTimeout(function(){
+          if (scrollNext || (lastSettled && h < lastSettled)) scrollToBox();
+          scrollNext = false; lastSettled = h;
+        }, 250);
+      }
+    } else if (ev === 'calendly.date_and_time_selected') {
+      scrollNext = true;
+    } else if (ev === 'calendly.event_scheduled' && !scheduled) {
+      scheduled = true;
+      location.href = CONFIG.THANK_YOU_URL + (location.search || '');   // Schedule fires on the thank-you page
+    }
+  });
+
+  var card = document.getElementById('fcard'), book = document.getElementById('book');
+  var url = buildUrl({});
+  document.getElementById('calLink').href = url;
+  mountCalendly(document.getElementById('bkWrap'), url, function(){
+    document.getElementById('bkState').classList.remove('show');
+    card.classList.remove('is-booking'); book.classList.remove('wide');
+    document.getElementById('fqNoCal').classList.add('show');
+  });
+})();
+</script>
+</body>
+</html>
